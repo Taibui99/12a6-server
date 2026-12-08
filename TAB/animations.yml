@@ -1,0 +1,8 @@
+# TAB animations - 12a6 Sever
+bossbar-tips:
+  change-interval: 4000
+  texts:
+    - "&#38BDF8&l12a6 Sever &8| &fOnline: &a%online% &8| &fPing: &e%ping%ms &8| &fGiờ: &b%time%"
+    - "&#F59E0B&lMẸO: &fGõ &b/diemdanh &fđể quay 12 quà ngẫu nhiên mỗi ngày!"
+    - "&#22C55E&lMẸO: &fGiữ &eShift (Ngồi) &fkhi chặt cây / đào quặng để farm siêu nhanh!"
+    - "&#EC4899&lMẸO: &fGõ &b/skills &fxem Level | &b/help &fxem toàn bộ lệnh!"

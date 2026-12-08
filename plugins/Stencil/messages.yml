@@ -1,0 +1,189 @@
+# Stencil messages. Edit freely and /stencil reload.
+#
+# Formatting uses MiniMessage: https://docs.advntr.dev/minimessage/format.html
+#   <sc>text</sc>   renders text in small caps (ᴀʙᴄ) when small-caps is true below.
+#   <prefix>        inserts the prefix defined here.
+#   <accent>        opens the accent gradient; close it with </accent>.
+#   <name>          placeholders are listed next to each message; they never need editing.
+# Missing keys are filled in from the defaults when the plugin starts.
+
+messages-version: 2
+small-caps: true
+prefix: "<b><gradient:#7DF9FF:#6C8CFF><sc>Stencil</sc></gradient></b> <dark_gray>»</dark_gray> "
+accent-from: "#7DF9FF"
+accent-to: "#6C8CFF"
+
+general:
+  no-permission: "<prefix><red><sc>you don't have permission for that</sc></red>"
+  players-only: "<prefix><gray><sc>run this in game</sc></gray>"
+  config-reloaded: "<prefix><gray><sc>config and messages reloaded</sc></gray>"
+  version: "<prefix><gray><sc>version</sc> <white><version></white></gray>"   # <version>
+  unknown: "<prefix><red><sc>unknown sub-command</sc> <white><input></white><sc>, try</sc> <white>/stencil help</white></red>"   # <input>
+  no-placement: "<prefix><gray><sc>nothing loaded yet</sc> <dark_gray>-</dark_gray> <white>/stencil load <file></white> <gray><sc>or</sc> <white>/stencil list</white></gray>"
+  world-not-allowed: "<prefix><red><sc>stencil is not allowed in this world</sc></red>"
+  bad-coords: "<prefix><red><sc>give three coordinates like</sc> <white>100 64 -20</white> <sc>or</sc> <white>~ ~5 ~</white></red>"
+
+words:
+  on-word: "on"
+  off-word: "off"
+  stacks: " st"
+  shulkers: " sb"
+
+help:
+  header: "<accent><b><sc>stencil</sc></b></accent> <dark_gray>»</dark_gray> <gray><sc>schematic holograms, no mod needed</sc></gray>"
+  entry: '   <click:suggest_command:"<suggest>"><hover:show_text:"<white><syntax></white><newline><gray><sc><description></sc></gray>"><accent><command></accent></hover></click> <dark_gray>-</dark_gray> <gray><sc><description></sc></gray>'   # <command> <suggest> <syntax> <description>
+  commands:
+    load: { command: "/stencil load", suggest: "/stencil load ", syntax: "/stencil load <file|url>", description: "load a schematic and place it where you stand" }
+    list: { command: "/stencil list", suggest: "/stencil list", syntax: "/stencil list [filter]", description: "schematics on the server" }
+    unload: { command: "/stencil unload", suggest: "/stencil unload", syntax: "/stencil unload", description: "remove your placement" }
+    toggle: { command: "/stencil toggle", suggest: "/stencil toggle", syntax: "/stencil toggle", description: "hide or show the hologram" }
+    move: { command: "/stencil move", suggest: "/stencil move ", syntax: "/stencil move [here|x y z]", description: "move the origin to you or to coordinates" }
+    nudge: { command: "/stencil nudge", suggest: "/stencil nudge ", syntax: "/stencil nudge <up|down|north|south|east|west|forward|back|left|right> [n]", description: "shift the placement" }
+    rotate: { command: "/stencil rotate", suggest: "/stencil rotate", syntax: "/stencil rotate [cw|ccw|180|reset]", description: "turn the placement" }
+    mirror: { command: "/stencil mirror", suggest: "/stencil mirror", syntax: "/stencil mirror [x|z|off]", description: "mirror the placement" }
+    layer: { command: "/stencil layer", suggest: "/stencil layer ", syntax: "/stencil layer [here|up|down|below|single|off|<y>]", description: "show one layer at a time" }
+    radius: { command: "/stencil radius", suggest: "/stencil radius ", syntax: "/stencil radius <blocks>", description: "how far around you ghosts are drawn" }
+    materials: { command: "/stencil materials", suggest: "/stencil materials", syntax: "/stencil materials [page]", description: "what you still need" }
+    verify: { command: "/stencil verify", suggest: "/stencil verify", syntax: "/stencil verify [on|off|now]", description: "highlight wrong, missing and extra blocks" }
+    easyplace: { command: "/stencil easyplace", suggest: "/stencil easyplace", syntax: "/stencil easyplace [on|off]", description: "right-click a ghost to place the right block" }
+    info: { command: "/stencil info", suggest: "/stencil info", syntax: "/stencil info", description: "details about your placement" }
+    menu: { command: "/stencil menu", suggest: "/stencil menu", syntax: "/stencil", description: "the stencil menu" }
+    wand: { command: "/stencil wand", suggest: "/stencil wand", syntax: "/stencil wand", description: "a selection wand: left-click pos1, right-click pos2" }
+    save: { command: "/stencil save", suggest: "/stencil save ", syntax: "/stencil save <name>", description: "save your selection as a .litematic" }
+    paste: { command: "/stencil paste", suggest: "/stencil paste", syntax: "/stencil paste [air]", description: "build the whole schematic at once" }
+    undo: { command: "/stencil undo", suggest: "/stencil undo", syntax: "/stencil undo", description: "undo your last paste" }
+    reload: { command: "/stencil reload", suggest: "/stencil reload", syntax: "/stencil reload", description: "reload config.yml and messages.yml" }
+
+load:
+  usage: "<prefix><gray><sc>usage</sc> <white>/stencil load <file|url></white></gray>"
+  loading: "<prefix><gray><sc>loading</sc> <white><name></white><sc>…</sc></gray>"   # <name>
+  loaded: "<prefix><gray><sc>loaded</sc> <accent><name></accent> <dark_gray>-</dark_gray> <white><x></white><dark_gray>×</dark_gray><white><y></white><dark_gray>×</dark_gray><white><z></white><gray>, <white><blocks></white> <sc>blocks, placed at your feet</sc></gray>"   # <name> <x> <y> <z> <blocks>
+  failed: "<prefix><red><sc>could not load:</sc> <white><error></white></red>"   # <error>
+  unknown-states: "<prefix><yellow><white><count></white> <sc>block states are unknown to this server and were treated as air</sc></yellow>"   # <count>
+  restored: "<prefix><gray><sc>your placement of</sc> <accent><name></accent> <sc>is back</sc></gray>"   # <name>
+  restore-failed: "<prefix><yellow><sc>your saved placement could not be restored:</sc> <white><error></white></yellow>"   # <error>
+  unloaded: "<prefix><gray><sc>unloaded</sc> <white><name></white></gray>"   # <name>
+
+list:
+  header: "<accent><b><sc>schematics</sc></b></accent> <dark_gray>»</dark_gray> <gray><white><count></white> <sc>files</sc></gray>"   # <count>
+  entry: '   <click:run_command:"<load>"><hover:show_text:"<gray><sc>click to load</sc></gray>"><white><file></white></hover></click>'   # <file> <load>
+  more: "   <dark_gray><sc>and</sc> <count> <sc>more, add a filter</sc></dark_gray>"   # <count>
+  empty: "<prefix><gray><sc>no schematics yet - drop .litematic files into</sc> <white>plugins/Stencil/schematics</white></gray>"
+
+info:
+  lines:
+    - "<accent><b><sc><name></sc></b></accent> <dark_gray>»</dark_gray> <gray><white><source></white> <dark_gray>(<format>, by <author>)</dark_gray></gray>"
+    - "<gray>  <sc>size</sc> <white><x></white><dark_gray>×</dark_gray><white><y></white><dark_gray>×</dark_gray><white><z></white>  <sc>blocks</sc> <white><blocks></white> <dark_gray>/ <volume></dark_gray>  <sc>states</sc> <white><states></white>  <sc>block entities</sc> <white><tiles></white></gray>"
+    - "<gray>  <sc>origin</sc> <white><coords></white> <dark_gray>in <world></dark_gray>  <sc>rotation</sc> <white><rotation></white>  <sc>mirror</sc> <white><mirror></white>  <sc>layer</sc> <white><layer></white></gray>"
+    - "<gray>  <sc>visible</sc> <white><visible></white>  <sc>easy place</sc> <white><easyplace></white>  <sc>verify</sc> <white><verify></white>  <sc>ghosts drawn</sc> <white><ghosts></white>  <sc>built</sc> <white><progress></white></gray>"
+
+place:
+  moved: "<prefix><gray><sc>origin now at</sc> <white><coords></white></gray>"   # <coords>
+  nudge-usage: "<prefix><gray><sc>usage</sc> <white>/stencil nudge <up|down|north|south|east|west|forward|back|left|right> [blocks]</white></gray>"
+  rotated: "<prefix><gray><sc>rotation</sc> <white><rotation></white></gray>"   # <rotation>
+  mirrored: "<prefix><gray><sc>mirror</sc> <white><mirror></white></gray>"   # <mirror>
+  layer-off: "<prefix><gray><sc>showing every layer</sc></gray>"
+  layer-single: "<prefix><gray><sc>layer</sc> <white><index></white><dark_gray>/<count></dark_gray> <dark_gray>(y <y>)</dark_gray></gray>"   # <y> <index> <count>
+  layer-below: "<prefix><gray><sc>layers up to</sc> <white><index></white><dark_gray>/<count></dark_gray> <dark_gray>(y <y>)</dark_gray></gray>"   # <y> <index> <count>
+  layer-usage: "<prefix><gray><sc>usage</sc> <white>/stencil layer [here|up|down|below|single|off|<y>]</white></gray>"
+  radius: "<prefix><gray><sc>ghosts drawn within</sc> <white><radius></white> <sc>blocks</sc></gray>"   # <radius>
+  radius-usage: "<prefix><gray><sc>usage</sc> <white>/stencil radius <1-<max>></white> <dark_gray>(0 = default)</dark_gray></gray>"   # <max>
+  shown: "<prefix><gray><sc>hologram shown</sc></gray>"
+  hidden: "<prefix><gray><sc>hologram hidden</sc></gray>"
+
+materials:
+  header: "<accent><b><sc>materials</sc></b></accent> <dark_gray>»</dark_gray> <gray><white><name></white> <dark_gray>- page <page>/<pages> -</dark_gray> <white><remaining></white> <sc>blocks to go</sc></gray>"   # <name> <page> <pages> <remaining>
+  row: "  <state> <white><item></white> <dark_gray>×</dark_gray> <accent><remaining></accent> <dark_gray>(<stacks>)</dark_gray> <gray><sc>carrying</sc> <white><have></white></gray>"   # <item> <remaining> <stacks> <have> <total> <state>
+  footer: '   <click:run_command:"<next>"><gray><sc>page</sc> <white><page></white><dark_gray>/<pages></dark_gray> <dark_gray>-</dark_gray> <accent><sc>next page</sc></accent></gray></click>'   # <page> <pages> <next>
+  empty: "<prefix><gray><sc>this schematic needs no items</sc></gray>"
+  unverified: "<dark_gray><sc>tip:</sc> /stencil verify now <sc>subtracts what is built</sc></dark_gray>"
+  done: "<green>✔</green>"
+  carried: "<aqua>●</aqua>"
+  short: "<dark_gray>○</dark_gray>"
+
+verify:
+  "on": "<prefix><gray><sc>verify on</sc> <dark_gray>-</dark_gray> <aqua><sc>missing</sc></aqua> <red><sc>wrong</sc></red> <light_purple><sc>extra</sc></light_purple> <sc>glow; scanning…</sc></gray>"
+  "off": "<prefix><gray><sc>verify off</sc></gray>"
+  scanning: "<prefix><gray><sc>scanning…</sc></gray>"
+  report: "<prefix><gray><accent><name></accent> <white><percent>%</white> <sc>built</sc> <dark_gray>(<correct>/<total>)</dark_gray> <dark_gray>-</dark_gray> <aqua><missing> <sc>missing</sc></aqua> <red><wrong> <sc>wrong</sc></red> <light_purple><extra> <sc>extra</sc></light_purple> <dark_gray><unloaded> unloaded</dark_gray></gray>"   # <name> <percent> <correct> <total> <missing> <wrong> <extra> <unloaded>
+  complete: "<prefix><green><sc>the build matches the schematic exactly</sc></green>"
+
+easy-place:
+  "on": "<prefix><gray><sc>easy place on</sc> <dark_gray>-</dark_gray> <sc>right-click a ghost with the block, or an empty hand</sc></gray>"
+  "off": "<prefix><gray><sc>easy place off</sc></gray>"
+  need: "<red><sc>you need</sc> <white><item></white></red>"   # <item>
+  unsupported: "<yellow><white><item></white> <sc>needs something to sit on first</sc></yellow>"   # <item>
+
+paste:
+  started: "<prefix><gray><sc>pasting</sc> <white><count></white> <sc>blocks…</sc></gray>"   # <count>
+  progress: "<gray><sc>pasting</sc> <white><percent>%</white></gray>"   # <percent>
+  progress-undo: "<gray><sc>undoing</sc> <white><percent>%</white></gray>"   # <percent>
+  done: "<prefix><green><sc>pasted</sc> <white><count></white> <sc>blocks</sc></green> <dark_gray>- /stencil undo takes it back</dark_gray>"   # <count>
+  undone: "<prefix><gray><sc>restored</sc> <white><count></white> <sc>blocks</sc></gray>"   # <count>
+  busy: "<prefix><yellow><sc>a paste is still running</sc></yellow>"
+  no-undo: "<prefix><gray><sc>nothing to undo</sc></gray>"
+  cancelled: "<prefix><yellow><sc>paste cancelled</sc></yellow>"
+
+select:
+  pos1: "<prefix><gray><sc>corner 1</sc> <white><coords></white></gray>"   # <coords>
+  pos2: "<prefix><gray><sc>corner 2</sc> <white><coords></white></gray>"   # <coords>
+  size: "<dark_gray>   <sc>selection</sc> <x>×<y>×<z> = <volume> <sc>blocks</sc></dark_gray>"   # <x> <y> <z> <volume>
+  none: "<prefix><red><sc>select two corners first</sc> <dark_gray>-</dark_gray> <white>/stencil wand</white> <sc>or</sc> <white>/stencil pos1</white></red>"
+
+save:
+  usage: "<prefix><gray><sc>usage</sc> <white>/stencil save <name></white></gray>"
+  bad-name: "<prefix><red><sc>names may use letters, digits, spaces, dots, dashes and underscores</sc></red>"
+  saving: "<prefix><gray><sc>saving</sc> <white><name></white> <dark_gray>(<volume> blocks)</dark_gray><sc>…</sc></gray>"   # <name> <volume>
+  saved: "<prefix><green><sc>saved</sc> <white><file></white> <dark_gray>(<blocks> blocks)</dark_gray></green> <gray><sc>- load it with</sc> <white>/stencil load <name></white></gray>"   # <name> <file> <blocks>
+  failed: "<prefix><red><sc>could not save:</sc> <white><error></white></red>"   # <error>
+
+wand:
+  name: "<accent><sc>stencil wand</sc></accent>"
+  lore:
+    - "<gray><sc>left-click</sc> <white>corner 1</white></gray>"
+    - "<gray><sc>right-click</sc> <white>corner 2</white></gray>"
+    - "<dark_gray><sc>then</sc> /stencil save <name></dark_gray>"
+  given: "<prefix><gray><sc>wand in your inventory</sc></gray>"
+
+dialog:
+  close: "<white><sc>close</sc></white>"
+  back: "<white><sc>back</sc></white>"
+  prev: "<white><sc>◀ previous</sc></white>"
+  next: "<white><sc>next ▶</sc></white>"
+  hub:
+    title: "<accent><b><sc>stencil</sc></b></accent>"
+    name: "<gray><sc>schematic</sc> <white><name></white></gray>"   # <name>
+    size: "<gray><sc>size</sc> <white><x>×<y>×<z></white>  <sc>blocks</sc> <white><blocks></white></gray>"   # <x> <y> <z> <blocks>
+    where: "<gray><sc>origin</sc> <white><coords></white>  <sc>rotation</sc> <white><rotation></white>  <sc>mirror</sc> <white><mirror></white></gray>"   # <coords> <rotation> <mirror>
+    progress: "<gray><sc>built</sc> <white><percent>%</white>  <aqua><missing> <sc>missing</sc></aqua> <red><wrong> <sc>wrong</sc></red> <light_purple><extra> <sc>extra</sc></light_purple></gray>"   # <percent> <missing> <wrong> <extra>
+    layer-all: "<gray><sc>layer</sc> <white><sc>all layers</sc></white></gray>"
+    layer-at: "<gray><sc>layer</sc> <white><index></white><dark_gray>/<count></dark_gray> <dark_gray>(y <y>)</dark_gray></gray>"   # <y> <index> <count>
+    layer-upto: "<gray><sc>layers up to</sc> <white><index></white><dark_gray>/<count></dark_gray> <dark_gray>(y <y>)</dark_gray></gray>"   # <y> <index> <count>
+    show: "<white><sc>hologram: off</sc></white>"
+    hide: "<white><sc>hologram: on</sc></white>"
+    materials: "<white><sc>materials</sc></white>"
+    layer-up: "<white><sc>layer ▲</sc></white>"
+    layer-down: "<white><sc>layer ▼</sc></white>"
+    layer-here: "<white><sc>layer at my height</sc></white>"
+    layer-off: "<white><sc>show all layers</sc></white>"
+    layer-below: "<white><sc>show layers below</sc></white>"
+    layer-single: "<white><sc>show single layer</sc></white>"
+    rotate: "<white><sc>rotate ↻</sc></white>"
+    mirror: "<white><sc>mirror</sc></white>"
+    move-here: "<white><sc>move here</sc></white>"
+    verify-on: "<white><sc>verify: on</sc></white>"
+    verify-off: "<white><sc>verify: off</sc></white>"
+    verify-now: "<white><sc>scan now</sc></white>"
+    easy-on: "<white><sc>easy place: on</sc></white>"
+    easy-off: "<white><sc>easy place: off</sc></white>"
+    schematics: "<white><sc>schematics…</sc></white>"
+    unload: "<white><sc>unload</sc></white>"
+  picker:
+    title: "<accent><b><sc>schematics</sc></b></accent>"
+    hint: "<gray><white><count></white> <sc>files - click one to place it at your feet</sc></gray>"   # <count>
+    empty: "<gray><sc>no schematics yet - drop .litematic files into</sc> <white>plugins/Stencil/schematics</white> <sc>or use</sc> <white>/stencil load <url></white></gray>"
+    refresh: "<white><sc>refresh list</sc></white>"
+  materials:
+    title: "<accent><b><sc>materials</sc></b></accent> <dark_gray>- <name></dark_gray>"   # <name>
+    summary: "<gray><white><remaining></white> <sc>blocks to go</sc>  <dark_gray>page <page>/<pages></dark_gray></gray>"   # <remaining> <page> <pages>
+    row: "<state> <white><item></white> <dark_gray>×</dark_gray> <accent><remaining></accent> <dark_gray>(<stacks>)</dark_gray> <gray><sc>have</sc> <white><have></white></gray>"   # <item> <remaining> <stacks> <have> <state>

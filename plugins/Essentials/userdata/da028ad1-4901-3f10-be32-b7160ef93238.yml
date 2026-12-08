@@ -1,0 +1,49 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 116.110.41.180
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796710549768
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796709814045
+  login: 1796709889077
+money: '0'
+last-account-name: Binchandi
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: -790.6570890978217
+    y: 63.0
+    z: -1290.7447732182038
+    yaw: 161.22811889648438
+    pitch: 13.811469078063965
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -160.05700817991362
+  y: 88.0
+  z: 1909.503991108924
+  yaw: 96.53564453125
+  pitch: 5.269134044647217
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -833.3000000119209
+  y: -16.0
+  z: -1448.2613765022352
+  yaw: -90.59970092773438
+  pitch: 15.85986042022705
+nickname: binchandi

@@ -1,0 +1,14 @@
+name: .Kunn149
+events:
+  diemdanh_hang_ngay:
+    one_time: true
+    cooldown: 1796493113596
+  hardcore_first_join:
+    one_time: true
+    cooldown: 0
+  hardcore_bleeding:
+    one_time: false
+    cooldown: 1796691265772
+  fix_chi_so_v3:
+    one_time: true
+    cooldown: 0

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 123.31.207.92
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796605566728
+  login: 1796605558842
+money: '0'
+last-account-name: NDkhang
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -15.5
+  y: 78.0
+  z: -34.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -16.5
+  y: 78.0
+  z: -31.5
+  yaw: 85.79438018798828
+  pitch: -3.0002753734588623

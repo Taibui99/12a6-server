@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 14.234.165.218
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796478644575
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796479357861
+  login: 1796478638962
+money: '0'
+last-account-name: taibuiiii
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 5.593427046839848
+  y: 72.59749999642372
+  z: -50.95146155891276
+  yaw: 80.39588928222656
+  pitch: 38.69979476928711
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -19.199912022678255
+  y: 78.0
+  z: -30.470799188791542
+  yaw: -113.40567779541016
+  pitch: 14.399739265441895

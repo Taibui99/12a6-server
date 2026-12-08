@@ -1,0 +1,111 @@
+patterns:
+- type: stat
+  stat: crit_chance
+  value: 1
+  pattern:
+    interval: 1
+- type: stat
+  stat: strength
+  value: 1
+  pattern:
+    interval: 2
+levels:
+  2:
+  - type: stat
+    stat: crit_chance
+    value: 1
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 2/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 2/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  4:
+  - type: stat
+    stat: crit_chance
+    value: 1
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 3/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 3/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  6:
+  - type: stat
+    stat: crit_chance
+    value: 2
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 4/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 4/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  8:
+  - type: stat
+    stat: crit_chance
+    value: 2
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 5/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 5/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  10:
+  - type: stat
+    stat: crit_chance
+    value: 3
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 6/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 6/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  13:
+  - type: stat
+    stat: crit_chance
+    value: 3
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 7/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 7/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  16:
+  - type: stat
+    stat: crit_chance
+    value: 4
+  - type: stat
+    stat: crit_damage
+    value: 2
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 8/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 8/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  20:
+  - type: stat
+    stat: crit_chance
+    value: 5
+  - type: stat
+    stat: crit_damage
+    value: 2
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 9/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 9/10] Thăng cấp tinh thông nghề &bCung Thủ'
+  25:
+  - type: stat
+    stat: crit_chance
+    value: 6
+  - type: stat
+    stat: crit_damage
+    value: 3
+  - type: command
+    executor: console
+    command: tellraw {player} {"text":"[Kỹ Năng] Bạn đã đạt Bậc 10/10 nghề Cung Thủ!","color":"gold"}
+    display: '&e[Bậc 10/10] Thăng cấp tinh thông nghề &bCung Thủ'

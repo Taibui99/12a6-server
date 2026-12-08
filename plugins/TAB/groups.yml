@@ -1,0 +1,19 @@
+# Cấu hình hiển thị Rank cho TAB (đồng bộ với LuckPerms)
+admin:
+  tabprefix: "&#EF4444&l[Admin] &f"
+  tagprefix: "&#EF4444&l[Admin] &f"
+loptruong:
+  tabprefix: "&#F59E0B&l[Lớp Trưởng] &f"
+  tagprefix: "&#F59E0B&l[Lớp Trưởng] &f"
+thanhvien:
+  tabprefix: "&#22C55E[Thành Viên] &f"
+  tagprefix: "&#22C55E[Thành Viên] &f"
+default:
+  tabprefix: "&7[Học Sinh] &f"
+  tagprefix: "&7[Học Sinh] &f"
+
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%"
+  tabsuffix: ""
+  tagsuffix: ""

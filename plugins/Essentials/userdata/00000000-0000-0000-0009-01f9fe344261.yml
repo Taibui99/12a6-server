@@ -1,0 +1,58 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 116.110.41.98
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796657899267
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796658236428
+  login: 1796657460999
+  kits:
+    tantu: 1796141725136
+money: '0'
+last-account-name: .NguyennVu5334
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 267.253
+  y: 153.0
+  z: -382.714
+  yaw: -129.7351837158203
+  pitch: -55.385162353515625
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -14.734975
+  y: 79.0
+  z: 3.0693047
+  yaw: 176.8814697265625
+  pitch: 39.27008056640625
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: 271.35983
+    y: 150.0
+    z: -384.94553
+    yaw: -19.5308837890625
+    pitch: 29.584808349609375
+  farm:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: 268.7384
+    y: 153.0
+    z: -383.61002
+    yaw: 177.1607666015625
+    pitch: -3.8943634033203125

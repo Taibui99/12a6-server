@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 14.184.53.13
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796580064916
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796662238580
+  login: 1796661694403
+money: '0'
+last-account-name: .phatchimtocutee
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 95.30001001192093
+  y: 79.0
+  z: -59.30001001192093
+  yaw: -154.28167724609375
+  pitch: 19.277481079101562
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 123.38247
+  y: 80.0
+  z: -69.42002
+  yaw: -64.38427734375
+  pitch: -17.145538330078125
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: -796.0606
+    y: 63.0
+    z: -1285.1473
+    yaw: -166.06454467773438
+    pitch: 25.656967163085938

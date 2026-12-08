@@ -1,0 +1,47 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_log": 4,
+      "minecraft:cherry_log": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:oak_planks": 16,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 3287,
+      "minecraft:walk_one_cm": 55112,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 210,
+      "minecraft:damage_dealt": 26,
+      "minecraft:play_time": 14715,
+      "minecraft:jump": 171,
+      "minecraft:time_since_death": 4175,
+      "minecraft:sprint_one_cm": 68263,
+      "minecraft:open_chest": 4,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:fall_one_cm": 4235,
+      "minecraft:total_world_time": 14715,
+      "minecraft:fly_one_cm": 9507,
+      "minecraft:crouch_one_cm": 388,
+      "minecraft:sneak_time": 99,
+      "minecraft:climb_one_cm": 121,
+      "minecraft:deaths": 2
+    },
+    "minecraft:mined": {
+      "minecraft:cherry_log": 1,
+      "minecraft:glass_pane": 2,
+      "minecraft:oak_leaves": 5,
+      "minecraft:birch_leaves": 1,
+      "minecraft:oak_log": 4
+    },
+    "minecraft:killed_by": {
+      "minecraft:zombie": 1
+    }
+  },
+  "DataVersion": 5023
+}

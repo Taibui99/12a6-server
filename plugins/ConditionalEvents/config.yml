@@ -1,0 +1,754 @@
+Config:
+  update_notification: true
+  data_save_time: 5
+  retain_player_data_until_restart: true
+  debug_actions: true
+  experimental:
+    variable_replacement: false
+  item_meta_variable_enabled: false
+  use_minimessage: false
+  register_commands:
+    - "welcome"
+    - "diemdanh"
+    - "laymenu"
+  to_condition_groups: {}
+Messages:
+  prefix: '&8[&b12a6 Sever&8] '
+  commandReload: '&aĐã tải lại cấu hình ConditionalEvents!'
+  commandNoPermissions: '&cBạn không có quyền sử dụng lệnh này.'
+  commandResetError: '&cDùng: &7/ce reset <player> <event>/all'
+  eventDoesNotExists: '&cSự kiện này không tồn tại trong config.'
+  eventDataReset: '&aĐã đặt lại dữ liệu cho &e%player% &atại sự kiện &e%event%&a!'
+  eventDataResetAll: '&aĐã đặt lại toàn bộ dữ liệu cho &e%player%&a!'
+  eventDataResetForAllPlayers: '&aĐã đặt lại dữ liệu cho &etất cả người chơi &atại sự kiện &e%event%&a!'
+  eventDataResetAllForAllPlayers: '&aĐã đặt lại dữ liệu cho tất cả người chơi.'
+  eventEnableError: '&cDùng: &7/ce enable <event>'
+  eventDisableError: '&cDùng: &7/ce disable <event>'
+  eventEnabled: '&aĐã bật sự kiện &7%event%&a.'
+  eventDisabled: '&aĐã tắt sự kiện &7%event%&a.'
+  eventIsNotEnabled: '&cSự kiện này hiện đang tắt.'
+  commandDebugError: '&cDùng: &7/ce debug <event>'
+  debugEnabled: '&aĐã bật debug cho sự kiện &7%event%&a!'
+  debugDisabled: '&aĐã tắt debug cho sự kiện &7%event%&a!'
+  debugEnabledPlayer: '&aĐã bật debug cho sự kiện &7%event% &avà người chơi &7%player%&a!'
+  debugDisabledPlayer: '&aĐã tắt debug cho sự kiện &7%event% &avà người chơi &7%player%&a!'
+  onlyPlayerCommand: '&cLệnh này chỉ người chơi trong game mới dùng được.'
+  playerHasNotPlayedRecentlyOrNoData: '&cNgười chơi này chưa vào gần đây hoặc không có dữ liệu.'
+  seconds: s
+  minutes: m
+  hours: h
+  days: d
+  placeholderAPICooldownReady: 'Sẵn sàng!'
+  placeholderAPICooldownNameError: 'Không có sự kiện tên này!'
+  commandCallError: '&cDùng: &7/ce call <event> (tùy chọn)%variable1%=<value1>'
+  commandCallInvalidEvent: '&cBạn chỉ có thể chạy sự kiện loại CALL.'
+  commandCallCorrect: '&aĐã chạy sự kiện &7%event% &athành công.'
+  commandCallCorrectPlayer: '&aĐã chạy sự kiện &7%event% &acho người chơi &7%player%&a.'
+  commandCallFailed: '&cKhông thể chạy sự kiện &7%event%&c. Kiểm tra lại cú pháp!'
+  playerNotOnline: '&cNgười chơi này hiện không online.'
+  commandItemError: '&cDùng: &7/ce item <save/remove> <name>'
+  savedItemDoesNotExists: '&cVật phẩm đã lưu này không tồn tại.'
+  savedItemRemoved: '&aĐã xóa vật phẩm &7%name%&a.'
+  mustHaveItemInHand: '&cBạn phải cầm một vật phẩm trên tay.'
+  savedItemAlreadyExists: '&cTên vật phẩm này đã tồn tại rồi.'
+  savedItemAdded: '&aĐã lưu vật phẩm &7%name%&a.'
+  commandInterruptError: '&cDùng: &7/ce interrupt <event> (tùy chọn)<player>'
+  commandInterruptCorrect: '&aĐã ngắt hành động của sự kiện &7%event%&a.'
+  commandInterruptCorrectPlayer: '&aĐã ngắt hành động của sự kiện &7%event% &acho &7%player%&a.'
+Events:
+  override_help_ui:
+    type: player_command
+    conditions:
+      - "%main_command% == /help"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: dm open help %player%"
+
+  mo_menu_bang_dong_ho:
+    type: item_interact
+    conditions:
+      - "%item% == CLOCK"
+      - "%item_name% contains Menu 12a6 Sever"
+      - "%action_type% == RIGHT_CLICK or %action_type% == SHIFT_RIGHT_CLICK"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: dm open main_menu %player%"
+
+  lay_dong_ho_menu:
+    type: player_command
+    conditions:
+      - "%main_command% == /laymenu"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: essentials:give %player% clock 1 name:&b&lMenu_12a6_Sever"
+        - "message: &a[12a6 Sever] &fĐã gửi &bĐồng Hồ Menu &fvào túi! Hãy cầm lên tay và &eChạm giữ / Chuột phải &fđể mở Menu mọi lúc!"
+
+  hardcore_first_join:
+    type: player_join
+    one_time: true
+    actions:
+      default:
+        - "console_command: minecraft:attribute %player% minecraft:max_health base set 8.0"
+        - "console_command: minecraft:attribute %player% minecraft:attack_damage base set 0.5"
+        - "console_command: minecraft:attribute %player% minecraft:attack_speed base set 1.8"
+        - "console_command: minecraft:attribute %player% minecraft:block_break_speed base set 0.1"
+        - "console_command: minecraft:attribute %player% minecraft:movement_speed base set 0.055"
+        - "console_command: minecraft:attribute %player% minecraft:jump_strength base set 0.39"
+    nang_6_tim_v1:
+    type: player_join
+    one_time: true
+    actions:
+      default:
+        - "console_command: minecraft:attribute %player% minecraft:max_health base set 8.0"
+
+  welcome_on_join:
+    type: player_join
+    actions:
+      default:
+        - "title: 10;60;15;&4&l☠ 12a6 CỰC KHÓ HARDCORE ☠;&fChào mừng &e%player% &f— Cày &e/skills &fđể mạnh dần!"
+        - "playsound: ENTITY_WITHER_SPAWN;5;0.8"
+        - "actionbar: &4[Hardcore Tối Đa] &fCày &e/skills &fđể tăng Máu, Tốc Độ, Nhảy và Đào/Chặt!;100"
+
+  hardcore_on_respawn:
+    type: player_respawn
+    actions:
+      default:
+        - "wait_ticks: 5"
+        - "console_command: minecraft:effect give %player% minecraft:weakness 15 1 true"
+        - "console_command: minecraft:effect give %player% minecraft:slowness 15 1 true"
+        - "console_command: minecraft:effect give %player% minecraft:hunger 20 1 true"
+        - "console_command: minecraft:effect give %player% minecraft:darkness 5 0 true"
+        - "actionbar: &4[Hardcore] &fBạn vừa hồi sinh — choáng váng và kiệt sức 5 giây!;100"
+
+  hardcore_bleeding:
+    type: player_damage
+    cooldown: 5
+    conditions:
+      - "%cause% == ENTITY_ATTACK or %cause% == PROJECTILE"
+      - "%random_1_100% <= 35"
+    actions:
+      default:
+        - "console_command: minecraft:effect give %player% minecraft:slowness 3 0 true"
+        - "console_command: minecraft:effect give %player% minecraft:weakness 3 0 true"
+        - "actionbar: &c&l🩸 CHẢY MÁU! &fBạn bị choáng và chậm trong 3 giây!;60"
+
+  hardcore_death_thunder:
+    type: player_death
+    actions:
+      default:
+        - "console_command: broadcast &4☠ &c%player% &fđã gục ngã trong thế giới &4Hardcore Cực Khó&f!"
+        - "console_command: execute at @a run playsound minecraft:entity.lightning_bolt.thunder master @p ~ ~ ~ 0.6 0.9"
+
+  diemdanh_hang_ngay:
+    type: player_command
+    cooldown: 7200
+    conditions:
+      - "%main_command% == /diemdanh"
+      - "%random_1_100% <= 1 execute tier_1"
+      - "%random_1_100% <= 5 execute tier_hiem"
+      - "%random_1_100% <= 18 execute tier_kha"
+      - "%random_1_100% <= 30 execute tier_xui"
+      - "%random_1_100% <= 65 execute tier_thuong"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: minecraft:give %player% bread 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &fQuà bình dân: &e3x Bánh Mì&f!"
+      tier_1:
+        - "cancel_event: true"
+        - "call_event: dd_pool_1"
+      tier_hiem:
+        - "cancel_event: true"
+        - "call_event: dd_pool_hiem"
+      tier_kha:
+        - "cancel_event: true"
+        - "call_event: dd_pool_kha"
+      tier_thuong:
+        - "cancel_event: true"
+        - "call_event: dd_pool_thuong"
+      tier_xui:
+        - "cancel_event: true"
+        - "call_event: dd_pool_xui"
+      one_time:
+        - "cancel_event: true"
+        - "playsound: ENTITY_VILLAGER_NO;10;1.0"
+        - "message: &c[Điểm Danh] &fBạn đã điểm danh hôm nay rồi! Lượt mới sẽ mở lúc &e00:00 &fđêm nay."
+
+  dd_pool_1:
+    type: call
+    conditions:
+      - "%random_1_7% == 1 execute p1"
+      - "%random_1_7% == 2 execute p2"
+      - "%random_1_7% == 3 execute p3"
+      - "%random_1_7% == 4 execute p4"
+      - "%random_1_7% == 5 execute p5"
+      - "%random_1_7% == 6 execute p6"
+    actions:
+      default:
+        - "console_command: minecraft:give %player% netherite_scrap 1"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &4&l[1%] CỰC HIẾM! &fBạn trúng &8&l1x Mảnh Netherite&f!"
+      p1:
+        - "console_command: minecraft:give %player% totem_of_undying 1"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &6&l[1%] CỰC HIẾM! &fBạn trúng &e&l1x Vật Tổ Bất Tử&f!"
+      p2:
+        - "console_command: minecraft:give %player% enchanted_golden_apple 1"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &d&l[1%] CỰC HIẾM! &fBạn trúng &d&l1x Táo Vàng Phù Phép&f!"
+      p3:
+        - "console_command: minecraft:give %player% trident 1"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &b&l[1%] CỰC HIẾM! &fBạn trúng &b&l1x Đinh Ba&f!"
+      p4:
+        - "console_command: minecraft:give %player% heart_of_the_sea 1"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &3&l[1%] CỰC HIẾM! &fBạn trúng &3&l1x Trái Tim Đại Dương&f!"
+      p5:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/ancient_city"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &5&l[1%] KHO BÁU! &fBạn mở trúng rương &5Thành Phố Cổ Đại&f!"
+      p6:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/bastion_treasure"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &6&l[1%] KHO BÁU! &fBạn mở trúng rương &6Pháo Đài Piglin&f!"
+
+  dd_pool_hiem:
+    type: call
+    conditions:
+      - "%random_1_15% == 1 execute p1"
+      - "%random_1_15% == 2 execute p2"
+      - "%random_1_15% == 3 execute p3"
+      - "%random_1_15% == 4 execute p4"
+      - "%random_1_15% == 5 execute p5"
+      - "%random_1_15% == 6 execute p6"
+      - "%random_1_15% == 7 execute p7"
+      - "%random_1_15% == 8 execute p8"
+      - "%random_1_15% == 9 execute p9"
+      - "%random_1_15% == 10 execute p10"
+      - "%random_1_15% == 11 execute p11"
+      - "%random_1_15% == 12 execute p12"
+      - "%random_1_15% == 13 execute p13"
+      - "%random_1_15% == 14 execute p14"
+    actions:
+      default:
+        - "console_command: minecraft:give %player% diamond 1"
+        - "playsound: UI_TOAST_CHALLENGE_COMPLETE;10;1.0"
+        - "message: &a[Điểm Danh] &b&l[HIẾM] &fBạn trúng &b&l1x Kim Cương&f!"
+      p1:
+        - "console_command: minecraft:give %player% golden_apple 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e&l[HIẾM] &fBạn trúng &e1x Táo Vàng&f!"
+      p2:
+        - "console_command: minecraft:give %player% saddle 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6&l[HIẾM] &fBạn trúng &61x Yên Ngựa&f!"
+      p3:
+        - "console_command: minecraft:give %player% name_tag 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f&l[HIẾM] &fBạn trúng &f1x Thẻ Tên&f!"
+      p4:
+        - "console_command: minecraft:give %player% ender_chest 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &5&l[HIẾM] &fBạn trúng &51x Rương Ender&f!"
+      p5:
+        - "console_command: minecraft:give %player% music_disc_pigstep 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &d&l[HIẾM] &fBạn trúng &d1x Đĩa Nhạc Pigstep&f!"
+      p6:
+        - "console_command: minecraft:give %player% music_disc_otherside 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &b&l[HIẾM] &fBạn trúng &b1x Đĩa Nhạc Otherside&f!"
+      p7:
+        - "console_command: minecraft:give %player% spyglass 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e&l[HIẾM] &fBạn trúng &e1x Ống Nhòm&f!"
+      p8:
+        - "console_command: minecraft:give %player% sniffer_egg 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &c&l[HIẾM] &fBạn trúng &c1x Trứng Sniffer&f!"
+      p9:
+        - "console_command: minecraft:give %player% blaze_rod 2"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6&l[HIẾM] &fBạn trúng &62x Que Quỷ Lửa&f!"
+      p10:
+        - "console_command: minecraft:give %player% ghast_tear 1"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f&l[HIẾM] &fBạn trúng &f1x Nước Mắt Ghast&f!"
+      p11:
+        - "console_command: minecraft:give %player% nautilus_shell 2"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &b&l[HIẾM] &fBạn trúng &b2x Vỏ Ốc Anh Vũ&f!"
+      p12:
+        - "console_command: minecraft:give %player% echo_shard 2"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &3&l[HIẾM] &fBạn trúng &32x Mảnh Tiếng Vọng&f!"
+      p13:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/buried_treasure"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e&l[KHO BÁU] &fBạn đào trúng &eRương Kho Báu Chôn Giấu&f!"
+      p14:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/shipwreck_treasure"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &b&l[KHO BÁU] &fBạn mở trúng &bRương Tàu Đắm&f!"
+
+  dd_pool_kha:
+    type: call
+    conditions:
+      - "%random_1_20% == 1 execute p1"
+      - "%random_1_20% == 2 execute p2"
+      - "%random_1_20% == 3 execute p3"
+      - "%random_1_20% == 4 execute p4"
+      - "%random_1_20% == 5 execute p5"
+      - "%random_1_20% == 6 execute p6"
+      - "%random_1_20% == 7 execute p7"
+      - "%random_1_20% == 8 execute p8"
+      - "%random_1_20% == 9 execute p9"
+      - "%random_1_20% == 10 execute p10"
+      - "%random_1_20% == 11 execute p11"
+      - "%random_1_20% == 12 execute p12"
+      - "%random_1_20% == 13 execute p13"
+      - "%random_1_20% == 14 execute p14"
+      - "%random_1_20% == 15 execute p15"
+      - "%random_1_20% == 16 execute p16"
+      - "%random_1_20% == 17 execute p17"
+      - "%random_1_20% == 18 execute p18"
+      - "%random_1_20% == 19 execute p19"
+    actions:
+      default:
+        - "console_command: minecraft:give %player% gold_ingot 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[KHÁ] &fBạn nhận được &63x Thỏi Vàng&f!"
+      p1:
+        - "console_command: minecraft:give %player% iron_ingot 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[KHÁ] &fBạn nhận được &f4x Thỏi Sắt&f!"
+      p2:
+        - "console_command: minecraft:give %player% experience_bottle 6"
+        - "playsound: ENTITY_EXPERIENCE_ORB_PICKUP;10;1.0"
+        - "message: &a[Điểm Danh] &a[KHÁ] &fBạn nhận được &a6x Bình Kinh Nghiệm&f!"
+      p3:
+        - "console_command: minecraft:give %player% ender_pearl 2"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &d[KHÁ] &fBạn nhận được &d2x Ngọc Ender&f!"
+      p4:
+        - "console_command: minecraft:give %player% emerald 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &a[KHÁ] &fBạn nhận được &a3x Ngọc Lục Bảo&f!"
+      p5:
+        - "console_command: minecraft:give %player% slime_ball 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &a[KHÁ] &fBạn nhận được &a4x Bóng Nhầy Slime&f!"
+      p6:
+        - "console_command: minecraft:give %player% amethyst_shard 6"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &d[KHÁ] &fBạn nhận được &d6x Mảnh Thạch Anh Tím&f!"
+      p7:
+        - "console_command: minecraft:give %player% quartz 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[KHÁ] &fBạn nhận được &f8x Thạch Anh Nether&f!"
+      p8:
+        - "console_command: minecraft:give %player% obsidian 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &8[KHÁ] &fBạn nhận được &84x Hắc Diện Thạch&f!"
+      p9:
+        - "console_command: minecraft:give %player% glowstone 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e[KHÁ] &fBạn nhận được &e4x Đá Phát Sáng&f!"
+      p10:
+        - "console_command: minecraft:give %player% firework_rocket 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &c[KHÁ] &fBạn nhận được &c8x Pháo Hoa&f!"
+      p11:
+        - "console_command: minecraft:give %player% honey_bottle 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[KHÁ] &fBạn nhận được &63x Chai Mật Ong&f!"
+      p12:
+        - "console_command: minecraft:give %player% magma_cream 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[KHÁ] &fBạn nhận được &63x Kem Dung Nham&f!"
+      p13:
+        - "console_command: minecraft:give %player% phantom_membrane 2"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[KHÁ] &fBạn nhận được &f2x Màng Phantom&f!"
+      p14:
+        - "console_command: minecraft:give %player% prismarine_crystals 6"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &b[KHÁ] &fBạn nhận được &b6x Tinh Thể Prismarine&f!"
+      p15:
+        - "console_command: minecraft:give %player% sea_lantern 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &b[KHÁ] &fBạn nhận được &b4x Đèn Biển&f!"
+      p16:
+        - "console_command: minecraft:give %player% crying_obsidian 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &5[KHÁ] &fBạn nhận được &53x Hắc Diện Thạch Khóc&f!"
+      p17:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/simple_dungeon"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[KHO BÁU] &fBạn mở trúng &6Rương Hầm Ngục&f!"
+      p18:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/abandoned_mineshaft"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e[KHO BÁU] &fBạn mở trúng &eRương Hầm Mỏ Bỏ Hoang&f!"
+      p19:
+        - "console_command: minecraft:loot give %player% loot minecraft:chests/ruined_portal"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &5[KHO BÁU] &fBạn mở trúng &5Rương Cổng Nether Hỏng&f!"
+
+  dd_pool_thuong:
+    type: call
+    conditions:
+      - "%random_1_25% == 1 execute p1"
+      - "%random_1_25% == 2 execute p2"
+      - "%random_1_25% == 3 execute p3"
+      - "%random_1_25% == 4 execute p4"
+      - "%random_1_25% == 5 execute p5"
+      - "%random_1_25% == 6 execute p6"
+      - "%random_1_25% == 7 execute p7"
+      - "%random_1_25% == 8 execute p8"
+      - "%random_1_25% == 9 execute p9"
+      - "%random_1_25% == 10 execute p10"
+      - "%random_1_25% == 11 execute p11"
+      - "%random_1_25% == 12 execute p12"
+      - "%random_1_25% == 13 execute p13"
+      - "%random_1_25% == 14 execute p14"
+      - "%random_1_25% == 15 execute p15"
+      - "%random_1_25% == 16 execute p16"
+      - "%random_1_25% == 17 execute p17"
+      - "%random_1_25% == 18 execute p18"
+      - "%random_1_25% == 19 execute p19"
+      - "%random_1_25% == 20 execute p20"
+      - "%random_1_25% == 21 execute p21"
+      - "%random_1_25% == 22 execute p22"
+      - "%random_1_25% == 23 execute p23"
+      - "%random_1_25% == 24 execute p24"
+    actions:
+      default:
+        - "console_command: minecraft:give %player% lapis_lazuli 6"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &9[THƯỜNG] &fBạn nhận được &96x Ngọc Lưu Ly&f!"
+      p1:
+        - "console_command: minecraft:give %player% coal 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &7[THƯỜNG] &fBạn nhận được &78x Than&f!"
+      p2:
+        - "console_command: minecraft:give %player% cherry_log 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &d[THƯỜNG] &fBạn nhận được &d8x Gỗ Anh Đào&f!"
+      p3:
+        - "console_command: minecraft:give %player% oak_log 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &68x Gỗ Sồi&f!"
+      p4:
+        - "console_command: minecraft:give %player% spruce_log 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &68x Gỗ Vân Sam&f!"
+      p5:
+        - "console_command: minecraft:give %player% dark_oak_log 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &68x Gỗ Sồi Sẫm&f!"
+      p6:
+        - "console_command: minecraft:give %player% mangrove_log 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &c[THƯỜNG] &fBạn nhận được &c8x Gỗ Đước&f!"
+      p7:
+        - "console_command: minecraft:give %player% cooked_beef 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &c[THƯỜNG] &fBạn nhận được &c4x Bò Bít Tết&f!"
+      p8:
+        - "console_command: minecraft:give %player% cooked_salmon 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &c[THƯỜNG] &fBạn nhận được &c4x Cá Hồi Nướng&f!"
+      p9:
+        - "console_command: minecraft:give %player% golden_carrot 3"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e[THƯỜNG] &fBạn nhận được &e3x Cà Rốt Vàng&f!"
+      p10:
+        - "console_command: minecraft:give %player% pumpkin_pie 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &64x Bánh Bí Ngô&f!"
+      p11:
+        - "console_command: minecraft:give %player% copper_ingot 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &68x Thỏi Đồng&f!"
+      p12:
+        - "console_command: minecraft:give %player% redstone 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &c[THƯỜNG] &fBạn nhận được &c8x Đá Đỏ&f!"
+      p13:
+        - "console_command: minecraft:give %player% arrow 12"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[THƯỜNG] &fBạn nhận được &f12x Mũi Tên&f!"
+      p14:
+        - "console_command: minecraft:give %player% torch 16"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e[THƯỜNG] &fBạn nhận được &e16x Đuốc&f!"
+      p15:
+        - "console_command: minecraft:give %player% lantern 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &64x Đèn Lồng&f!"
+      p16:
+        - "console_command: minecraft:give %player% glass 12"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &b[THƯỜNG] &fBạn nhận được &b12x Kính&f!"
+      p17:
+        - "console_command: minecraft:give %player% bamboo 16"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &a[THƯỜNG] &fBạn nhận được &a16x Cây Tre&f!"
+      p18:
+        - "console_command: minecraft:give %player% leather 6"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &6[THƯỜNG] &fBạn nhận được &66x Da Thuộc&f!"
+      p19:
+        - "console_command: minecraft:give %player% book 4"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &e[THƯỜNG] &fBạn nhận được &e4x Quyển Sách&f!"
+      p20:
+        - "console_command: minecraft:give %player% bone 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[THƯỜNG] &fBạn nhận được &f8x Xương&f!"
+      p21:
+        - "console_command: minecraft:give %player% string 8"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[THƯỜNG] &fBạn nhận được &f8x Sợi Chỉ&f!"
+      p22:
+        - "console_command: minecraft:give %player% clay_ball 16"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &7[THƯỜNG] &fBạn nhận được &716x Đất Sét&f!"
+      p23:
+        - "console_command: minecraft:give %player% white_wool 12"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &f[THƯỜNG] &fBạn nhận được &f12x Len Trắng&f!"
+      p24:
+        - "console_command: minecraft:give %player% sugar_cane 12"
+        - "playsound: ENTITY_PLAYER_LEVELUP;10;1.2"
+        - "message: &a[Điểm Danh] &a[THƯỜNG] &fBạn nhận được &a12x Cây Mía&f!"
+
+  dd_pool_xui:
+    type: call
+    conditions:
+      - "%random_1_10% == 1 execute p1"
+      - "%random_1_10% == 2 execute p2"
+      - "%random_1_10% == 3 execute p3"
+      - "%random_1_10% == 4 execute p4"
+      - "%random_1_10% == 5 execute p5"
+      - "%random_1_10% == 6 execute p6"
+      - "%random_1_10% == 7 execute p7"
+      - "%random_1_10% == 8 execute p8"
+      - "%random_1_10% == 9 execute p9"
+    actions:
+      default:
+        - "console_command: minecraft:execute at %player% run summon zombie ~1 ~ ~"
+        - "console_command: minecraft:execute at %player% run summon skeleton ~-1 ~ ~"
+        - "playsound: ENTITY_ZOMBIE_AMBIENT;10;0.8"
+        - "message: &c[Điểm Danh - XUI XẺO] &fTrúng... &4&l2 con Quái Vật&f!"
+      p1:
+        - "console_command: minecraft:effect give %player% minecraft:poison 6 0"
+        - "console_command: minecraft:effect give %player% minecraft:nausea 8 0"
+        - "playsound: ENTITY_WITCH_DRINK;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fÔi không! Bạn dính &2Độc &fvà &5Chóng Mặt&f!"
+      p2:
+        - "console_command: minecraft:effect give %player% minecraft:levitation 3 1"
+        - "playsound: ENTITY_SHULKER_SHOOT;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fỦa?! Bạn bị &bBay Lên Trời &f3 giây!"
+      p3:
+        - "console_command: minecraft:execute at %player% run summon silverfish ~ ~ ~"
+        - "console_command: minecraft:execute at %player% run summon silverfish ~ ~ ~"
+        - "console_command: minecraft:execute at %player% run summon silverfish ~ ~ ~"
+        - "playsound: ENTITY_SILVERFISH_AMBIENT;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fBọn &7Silverfish &fchui ra từ túi quà!"
+      p4:
+        - "console_command: minecraft:effect give %player% minecraft:wither 4 0"
+        - "playsound: ENTITY_BLAZE_SHOOT;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fQuà bị ám! Dính &8Héo Úa (Wither) &f4 giây!"
+      p5:
+        - "console_command: minecraft:effect give %player% minecraft:blindness 5 0"
+        - "console_command: minecraft:effect give %player% minecraft:slowness 5 1"
+        - "playsound: ENTITY_LIGHTNING_BOLT_THUNDER;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fBị &eSét Đánh Hụt&f! Mù và chậm 5 giây!"
+      p6:
+        - "console_command: minecraft:execute at %player% run summon cave_spider ~1 ~ ~"
+        - "console_command: minecraft:execute at %player% run summon cave_spider ~-1 ~ ~"
+        - "playsound: ENTITY_SPIDER_AMBIENT;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fÁ! &42 con Nhện Hang &fnhảy ra!"
+      p7:
+        - "console_command: minecraft:effect give %player% minecraft:hunger 15 2"
+        - "playsound: ENTITY_PLAYER_BURP;10;0.8"
+        - "message: &c[Điểm Danh - XUI XẺO] &fBụng réo! Bạn bị &6Đói Cồn Cào &f15 giây!"
+      p8:
+        - "console_command: minecraft:effect give %player% minecraft:weakness 15 1"
+        - "console_command: minecraft:effect give %player% minecraft:mining_fatigue 15 1"
+        - "playsound: ENTITY_ELDER_GUARDIAN_CURSE;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fMệt mỏi! Bị &7Yếu Ớt & Đào Chậm &f15 giây!"
+      p9:
+        - "console_command: minecraft:execute at %player% run summon bat ~ ~1 ~"
+        - "console_command: minecraft:execute at %player% run summon bat ~ ~1 ~"
+        - "console_command: minecraft:execute at %player% run summon bat ~ ~1 ~"
+        - "console_command: minecraft:execute at %player% run summon bat ~ ~1 ~"
+        - "playsound: ENTITY_BAT_AMBIENT;10;1.0"
+        - "message: &c[Điểm Danh - XUI XẺO] &fHết hồn! Một &8Bầy Dơi &fbay ra từ hộp quà!"
+
+  baotri:
+    type: call
+    actions:
+      default:
+        - "console_command: title @a times 10 60 20"
+        - "console_command: title @a subtitle {\"text\":\"Sau 3 phút nữa!\",\"color\":\"yellow\"}"
+        - "console_command: title @a title {\"text\":\"BẢO TRÌ\",\"color\":\"gold\",\"bold\":true}"
+        - "console_command: broadcast &c&l[BẢO TRÌ] &fServer sẽ bảo trì sau &e3 phút&f! Mọi người chuẩn bị cất đồ!"
+        - "wait: 30"
+        - "console_command: broadcast &c&l[THÔNG BÁO] &fCòn &e2 phút 30 giây &fnữa server sẽ bảo trì!"
+        - "wait: 60"
+        - "console_command: broadcast &c&l[THÔNG BÁO] &fCòn &e90 giây &fnữa!"
+        - "wait: 60"
+        - "console_command: broadcast &c&l[THÔNG BÁO] &fCòn &e30 giây &fnữa!"
+        - "wait: 20"
+        - "console_command: broadcast &c&l[THÔNG BÁO] &fCòn &e10 giây &fnữa!"
+        - "wait: 5"
+        - "console_command: title @a times 0 25 0"
+        - "console_command: title @a title {\"text\":\"5\",\"color\":\"red\",\"bold\":true}"
+        - "wait: 1"
+        - "console_command: title @a title {\"text\":\"4\",\"color\":\"red\",\"bold\":true}"
+        - "wait: 1"
+        - "console_command: title @a title {\"text\":\"3\",\"color\":\"red\",\"bold\":true}"
+        - "wait: 1"
+        - "console_command: title @a title {\"text\":\"2\",\"color\":\"red\",\"bold\":true}"
+        - "wait: 1"
+        - "console_command: title @a title {\"text\":\"1\",\"color\":\"red\",\"bold\":true}"
+        - "wait: 1"
+        - "console_command: whitelist on"
+        - "console_command: kickall &b[12a6 Sever] &fServer đang bảo trì cập nhật! Vào lại sau vài phút nhé!"
+
+  cap_quyen_chuan:
+    type: call
+    actions:
+      default:
+        - "console_command: lp group default permission set essentials.spawn true"
+        - "console_command: lp group default permission set essentials.home true"
+        - "console_command: lp group default permission set essentials.sethome true"
+        - "console_command: lp group default permission set essentials.delhome true"
+        - "console_command: lp group default permission set essentials.tpa true"
+        - "console_command: lp group default permission set essentials.tpahere true"
+        - "console_command: lp group default permission set essentials.tpaccept true"
+        - "console_command: lp group default permission set essentials.tpdeny true"
+        - "console_command: lp group default permission set essentials.back true"
+        - "console_command: lp group default permission set essentials.back.ondeath true"
+        - "console_command: lp group default permission set essentials.warp true"
+        - "console_command: lp group default permission set essentials.warp.list true"
+        - "console_command: lp group default permission set essentials.list true"
+        - "console_command: lp group default permission set essentials.msg true"
+        - "console_command: lp group default permission set essentials.r true"
+        - "console_command: lp group default permission set essentials.pay true"
+        - "console_command: lp group default permission set essentials.balance true"
+        - "console_command: lp group default permission set essentials.balancetop true"
+        - "console_command: lp group default permission set essentials.afk true"
+        - "console_command: lp group default permission set essentials.kit true"
+        - "console_command: lp group default permission set essentials.kits.tantu true"
+        - "console_command: lp group default permission set essentials.nick true"
+        - "console_command: lp group default permission set essentials.help true"
+        - "console_command: lp group default permission set essentials.rules true"
+        - "console_command: lp group default permission set deluxemenus.open true"
+        - "console_command: lp group default permission set deluxemenus.menu.main_menu true"
+        - "console_command: lp group default permission set deluxemenus.menu.welcome true"
+        - "console_command: lp group default permission set deluxemenus.menu.help true"
+        - "console_command: lp group default permission set tab.scoreboard.toggle true"
+        - "console_command: lp group default permission set tab.bossbar.toggle true"
+        - "console_command: lp group default permission set GSit.Sit true"
+        - "console_command: lp group default permission set GSit.Lay true"
+        - "console_command: lp group default permission set GSit.Crawl true"
+        - "console_command: lp group default permission set GSit.SitToggle true"
+        - "console_command: lp group default permission set tpagui.use true"
+        - "console_command: lp group default permission set auraskills.command.user true"
+        - "console_command: lp group default permission set betterveinminer.use true"
+        - "console_command: lp group default permission set betterveinminer.toggle true"
+        - "console_command: broadcast &a[12a6 Sever] &fĐã cấp toàn bộ quyền lệnh chuẩn cho người chơi!"
+
+  lenh_giudo_on:
+    type: player_command
+    conditions:
+      - "%main_command% == /giudo or %main_command% == /keepinv"
+      - "%arg_1% == on or %arg_1% == bat"
+      - "%player_is_op% == yes or %player_is_op% == true"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: execute in minecraft:overworld run gamerule keep_inventory true"
+        - "console_command: execute in minecraft:the_nether run gamerule keep_inventory true"
+        - "console_command: execute in minecraft:the_end run gamerule keep_inventory true"
+        - "console_command: lp group default permission set essentials.keepinv true"
+        - "console_command: broadcast &a[12a6 Sever] &fAdmin đã &aBẬT giữ túi đồ khi chết &fở cả Overworld, Địa Ngục & The End!"
+
+  lenh_giudo_off:
+    type: player_command
+    conditions:
+      - "%main_command% == /giudo or %main_command% == /keepinv"
+      - "%arg_1% == off or %arg_1% == tat"
+      - "%player_is_op% == yes or %player_is_op% == true"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: execute in minecraft:overworld run gamerule keep_inventory false"
+        - "console_command: execute in minecraft:the_nether run gamerule keep_inventory false"
+        - "console_command: execute in minecraft:the_end run gamerule keep_inventory false"
+        - "console_command: lp group default permission unset essentials.keepinv"
+        - "console_command: broadcast &e[12a6 Sever] &fAdmin đã &cTẮT giữ túi đồ khi chết &fở cả 3 thế giới!"
+
+  lenh_setsafezone:
+    type: player_command
+    conditions:
+      - "%main_command% == /setsafezone"
+      - "%player_is_op% == yes or %player_is_op% == true"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "player_command: //pos1"
+        - "player_command: //pos2"
+        - "player_command: //outset -h 25"
+        - "player_command: //expand vert"
+        - "player_command: rg define spawn"
+        - "player_command: rg redefine spawn"
+        - "player_command: rg flag spawn pvp deny"
+        - "player_command: rg flag spawn build deny"
+        - "player_command: rg flag spawn invincible allow"
+        - "player_command: rg flag spawn mob-spawning deny"
+        - "player_command: rg flag spawn creeper-explosion deny"
+        - "player_command: rg flag spawn tnt deny"
+        - "player_command: rg flag spawn greeting &a✦ Bạn đã bước vào Khu An Toàn (SafeZone)!"
+        - "player_command: rg flag spawn farewell &e⚔ Bạn đã rời Khu An Toàn — Cẩn thận PvP & Quái vật!"
+        - "player_command: setspawn"
+        - "message: &a[12a6 Sever] &fĐã tạo xong &aSafeZone (51x51 quanh chỗ đứng) &fvà đặt điểm &e/spawn&f!"
+
+  reset_diemdanh_00h:
+    type: repetitive_server
+    repetitive_time: 1200
+    cooldown: 120
+    conditions:
+      - "%server_time_HH:mm% == 00:00"
+    actions:
+      default:
+        - "console_command: ce reset all diemdanh_hang_ngay"
+        - "console_command: broadcast &a[Điểm Danh] &fĐã sang ngày mới (00:00)! Mọi người có thể gõ &e/diemdanh &fđể nhận quà hôm nay rồi!"
+
+  lenh_reset_diemdanh:
+    type: player_command
+    conditions:
+      - "%main_command% == /resetdiemdanh"
+      - "%player_is_op% == yes or %player_is_op% == true"
+    actions:
+      default:
+        - "cancel_event: true"
+        - "console_command: ce reset all diemdanh_hang_ngay"
+        - "console_command: broadcast &a[Điểm Danh] &fAdmin đã mở lại lượt &e/diemdanh &fmới cho cả server!"  
+  fix_chi_so_v3:
+    type: player_join
+    one_time: true
+    actions:
+      default:
+        - "console_command: minecraft:attribute %player% minecraft:max_health base set 8.0"
+        - "console_command: minecraft:attribute %player% minecraft:attack_damage base set 0.6"   
+        - "console_command: minecraft:attribute %player% minecraft:jump_strength base set 0.41" 

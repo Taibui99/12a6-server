@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 27.74.63.85
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796706561528
+  login: 1796706203803
+money: '0'
+last-account-name: .NNhaTramAnh
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 116.64758
+  y: 89.0
+  z: -79.299995
+  yaw: 155.4383544921875
+  pitch: 19.470016479492188
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 75.46189
+  y: 91.0
+  z: 54.928276
+  yaw: -178.1243896484375
+  pitch: 34.91160583496094

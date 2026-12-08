@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 123.31.207.92
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796315763341
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796700966880
+  login: 1796700829307
+money: '0'
+last-account-name: .tni06
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 271.3831
+  y: 147.0
+  z: -385.69745
+  yaw: 68.9505615234375
+  pitch: 68.65359497070312
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 76.961235
+  y: 69.0
+  z: -99.73918
+  yaw: 177.029052734375
+  pitch: -35.39042663574219

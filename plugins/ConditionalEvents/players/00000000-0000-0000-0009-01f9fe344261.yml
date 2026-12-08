@@ -1,0 +1,14 @@
+name: .NguyennVu5334
+events:
+  hardcore_first_join:
+    one_time: true
+    cooldown: 0
+  hardcore_bleeding:
+    one_time: false
+    cooldown: 1796657475336
+  diemdanh_hang_ngay:
+    one_time: true
+    cooldown: 1796650140709
+  fix_chi_so_v3:
+    one_time: true
+    cooldown: 0

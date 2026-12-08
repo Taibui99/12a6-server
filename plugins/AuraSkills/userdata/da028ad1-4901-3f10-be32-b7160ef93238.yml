@@ -1,0 +1,54 @@
+uuid: da028ad1-4901-3f10-be32-b7160ef93238
+skills:
+  auraskills/foraging:
+    level: 11
+    xp: 7126.640000000495
+  auraskills/farming:
+    level: 6
+    xp: 2028.910000000027
+  auraskills/fighting:
+    level: 9
+    xp: 202.0999999999804
+  auraskills/archery:
+    level: 0
+    xp: 50.0
+  auraskills/enchanting:
+    level: 7
+    xp: 4781.199999999997
+  auraskills/agility:
+    level: 7
+    xp: 2981.9751599999913
+  auraskills/fishing:
+    level: 0
+    xp: 0.0
+  auraskills/mining:
+    level: 11
+    xp: 10084.340000000364
+  auraskills/excavation:
+    level: 1
+    xp: 97.60000000000012
+  auraskills/alchemy:
+    level: 5
+    xp: 254.0
+  auraskills/defense:
+    level: 6
+    xp: 91.8207321613826
+mana: 28.8
+action_bar:
+  idle: true
+stat_modifiers:
+  '0':
+    name: mining-stamina
+    stat: auraskills/toughness
+    operation: ADD
+    value: 2.0
+  '1':
+    name: AbilityModifier-EnchantedStrength
+    stat: auraskills/strength
+    operation: ADD
+    value: 2.0
+ability_data:
+  auraskills/first_strike:
+    counter: 71
+  auraskills/xp_convert:
+    xp: 12.97276194461881

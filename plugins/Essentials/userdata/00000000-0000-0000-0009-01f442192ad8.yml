@@ -1,0 +1,50 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 14.234.165.218
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796455517180
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796537236729
+  login: 1796536692052
+  kits:
+    tantu: 1796122277053
+money: '0'
+last-account-name: .Wiliam_vn
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 7.4634
+  y: 72.0
+  z: -48.641693
+  yaw: -81.33148193359375
+  pitch: 39.141937255859375
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 4.2575345
+  y: 72.5
+  z: -54.00325
+  yaw: 58.409423828125
+  pitch: -1.029937744140625
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: -31.500462
+    y: 79.0
+    z: 11.323562
+    yaw: -3.71563720703125
+    pitch: 42.78712463378906

@@ -1,0 +1,108 @@
+menu_title: '&b&l✦ TRỢ GIÚP 12a6 Sever ✦'
+open_command:
+  - help
+  - trogiup
+  - huongdan
+size: 27
+register_command: true
+items:
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+      - 0-9
+      - 17-20
+      - 23-26
+    display_name: ' '
+
+  'help_teleport':
+    material: COMPASS
+    slot: 10
+    display_name: '&b&l1. Lệnh Di Chuyển'
+    lore:
+      - '&e/spawn &7- Về khu trung tâm Spawn'
+      - '&e/sethome &7- Lưu vị trí nhà hiện tại'
+      - '&e/home &7- Dịch chuyển về nhà'
+      - '&e/tpa <tên> &7- Xin dịch chuyển tới bạn'
+      - '&e/tpaccept &7- Đồng ý cho bạn tới'
+      - '&7(Tên điện thoại nhớ thêm dấu &f. &7ở đầu)'
+
+  'help_rewards':
+    material: GOLD_INGOT
+    slot: 11
+    display_name: '&6&l2. Điểm Danh & Nhận Quà'
+    lore:
+      - '&e/diemdanh &7- Quay 12 quà ngẫu nhiên'
+      - '&7(Nhận mỗi 24 giờ một lần)'
+      - '&e/kit tantu &7- Nhận bộ đồ tân thủ'
+      - '&e/welcome &7- Mở lại bảng chào mừng'
+
+  'help_skills':
+    material: DIAMOND_SWORD
+    slot: 12
+    display_name: '&c&l3. Level & Kỹ Năng RPG'
+    lore:
+      - '&e/skills &7- Xem bảng cấp độ & chỉ số'
+      - '&7Đào đá, chặt cây, đánh quái, câu cá'
+      - '&7đều tự động tăng Level và máu/sát thương!'
+
+  'help_fastfarm':
+    material: OAK_SAPLING
+    slot: 13
+    display_name: '&a&l4. Chặt Cây & Đào Quặng Nhanh'
+    lore:
+      - '&f• Chặt 1 phát đổ cả cây &7(Timber)'
+      - '&f• Đào 1 phát ăn cả cụm quặng &7(Veinminer)'
+      - ''
+      - '&e▸ Cách dùng: &fỞ chế độ Sinh tồn,'
+      - '&fgiữ nút &bNgồi (Shift) &ftrong lúc chặt/đào!'
+
+  'help_fun':
+    material: FISHING_ROD
+    slot: 14
+    display_name: '&d&l5. Giải Trí Lớp Học'
+    lore:
+      - '&e/sit &7- Ngồi (hoặc bấm chuột phải cầu thang)'
+      - '&e/lay &7- Nằm nghỉ (nhấn Ngồi để đứng dậy)'
+      - '&e/marry <tên> &7- Kết hôn với bạn cùng lớp'
+      - '&e/hug <tên> &7- Ôm bạn bè'
+
+  'help_graves':
+    material: GOLDEN_APPLE
+    slot: 15
+    display_name: '&e&l6. SafeZone & Thanh Máu'
+    lore:
+      - '&f• Đứng trong &aSafeZone (Spawn) &fsẽ được'
+      - '&7tự động hồi máu, no bụng & chống PvP'
+      - '&f• Đánh quái/PvP sẽ tự hiện &cThanh Máu'
+      - '&7ngay phía trên thanh công cụ.'
+
+  'help_ui':
+    material: NAME_TAG
+    slot: 16
+    display_name: '&3&l7. Đổi Tên & Giao Diện'
+    lore:
+      - '&e/nick <tên_mới> &7- Đổi tên trên Chat'
+      - '&7(Viết liền không dấu, vd: /nick Minh_12A6)'
+      - '&e/msg <tên> <tin> &7- Nhắn tin riêng'
+      - '&e/sb &7- Bật/Tắt bảng thông tin bên phải'
+      - '&e/bossbar &7- Bật/Tắt thanh chữ trên cùng'
+
+  'back_menu':
+    material: EMERALD
+    slot: 21
+    display_name: '&a&lMở Menu Chính (/menu)'
+    lore:
+      - '&7Chuyển nhanh sang bảng tiện ích'
+    left_click_commands:
+      - '[openguimenu] main_menu'
+    right_click_commands:
+      - '[openguimenu] main_menu'
+
+  'close':
+    material: BARRIER
+    slot: 22
+    display_name: '&c&lĐóng'
+    left_click_commands:
+      - '[close]'
+    right_click_commands:
+      - '[close]'

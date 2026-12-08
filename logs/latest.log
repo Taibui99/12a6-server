@@ -1,0 +1,321 @@
+[00:00:19] [Server thread/INFO]: [12a6 Sever] Người chơi này chưa vào gần đây hoặc không có dữ liệu.
+[00:00:19] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /broadcast &a[Điểm Danh] &fĐã sang ngày mới (00:00)! Mọi người có thể gõ &e/diemdanh &fđể nhận quà hôm nay rồi!
+[07:06:18] [User Authenticator #58/WARN]: [LuckPerms] LuckPerms already has data for player 'nguyennVu' - but this data is stored under a different UUID.
+[07:06:18] [User Authenticator #58/WARN]: [LuckPerms] 'nguyennVu' has previously used the unique ids [d1927256-bcf8-384f-93ac-3ecc3abc212c] but is now connecting with 'dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b'
+[07:06:18] [User Authenticator #58/WARN]: [LuckPerms] The UUID the player is connecting with now is NOT Mojang-assigned (type 3). This implies that THIS server is not authenticating correctly, but one (or more) of the other servers/proxies in the network are.
+[07:06:18] [User Authenticator #58/WARN]: [LuckPerms] If you're using BungeeCord/Velocity, please ensure that IP-Forwarding is setup correctly on all of your backend servers!
+[07:06:18] [User Authenticator #58/WARN]: [LuckPerms] See here for more info: https://luckperms.net/wiki/Network-Installation#pre-setup
+[07:06:18] [User Authenticator #58/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[07:06:19] [Server thread/INFO]: System chat: The base value for attribute Max Health for entity nguyennVu set to 8.0
+[07:06:19] [Server thread/INFO]: System chat: The base value for attribute Max Health for entity nguyennVu set to 8.0
+[07:06:19] [Server thread/INFO]: System chat: The base value for attribute Attack Damage for entity nguyennVu set to 0.6
+[07:06:19] [Server thread/INFO]: System chat: The base value for attribute Jump Strength for entity nguyennVu set to 0.41
+[07:06:19] [Server thread/INFO]: System chat: nguyennVu joined the game
+[07:06:19] [Server thread/INFO]: nguyennVu[/123.31.207.92:65449] logged in with entity id 711235 at ([minecraft:overworld]-15.5, 78.0, -34.5)
+[07:06:19] [Server thread/WARN]: [EssentialsSpawn] Bộ dụng cụ này không tồn tại.
+[07:08:04] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[07:08:04] [Server thread/INFO]: System chat: nguyennVu left the game
+[07:43:39] [NetherNet Built-in Signaling-5-4/INFO]: [Geyser-Spigot] Player connected with username Kunn149 (2225)
+[07:43:39] [localSession-8-4/INFO]: [Geyser-Spigot] Kunn149 (logged in as: Kunn149) has connected to the Java server
+[07:43:40] [TAB Processing Thread/INFO]: [TAB] [WARN] Player .Kunn149's group (builder) is not in sorting list! Sorting list: admin,loptruong,thanhvien,default. Player will be sorted on the bottom.
+[07:43:40] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Kunn149 joined (UUID: 00000000-0000-0000-0009-01f29bdd5a13)
+[07:43:40] [Server thread/INFO]: System chat: .Kunn149 joined the game
+[07:43:40] [Server thread/INFO]: .Kunn149[/123.31.207.92:0] logged in with entity id 712061 at ([minecraft:overworld]271.709, 153.0, -381.9933)
+[07:47:44] [User Authenticator #59/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[07:47:45] [Server thread/INFO]: System chat: nguyennVu joined the game
+[07:47:45] [Server thread/INFO]: nguyennVu[/123.31.207.92:51251] logged in with entity id 717046 at ([minecraft:overworld]43.59184544396085, 72.0, -79.75554723124814)
+[07:50:12] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[07:50:12] [Server thread/INFO]: System chat: nguyennVu left the game
+[07:50:53] [User Authenticator #60/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[07:50:54] [Server thread/INFO]: System chat: nguyennVu joined the game
+[07:50:54] [Server thread/INFO]: nguyennVu[/123.31.207.92:51275] logged in with entity id 726689 at ([minecraft:overworld]53.72670266992523, 72.0, -38.446389543288454)
+[07:50:54] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[07:50:54] [Server thread/INFO]: System chat: nguyennVu left the game
+[07:51:51] [User Authenticator #61/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[07:51:52] [Server thread/INFO]: System chat: nguyennVu joined the game
+[07:51:52] [Server thread/INFO]: nguyennVu[/123.31.207.92:59566] logged in with entity id 728078 at ([minecraft:overworld]53.72670266992523, 72.0, -38.446389543288454)
+[07:51:52] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[07:51:52] [Server thread/INFO]: System chat: nguyennVu left the game
+[07:54:25] [Server thread/INFO]: System chat: Applied effect Slowness to .Kunn149
+[07:54:25] [Server thread/INFO]: System chat: Applied effect Weakness to .Kunn149
+[07:54:36] [User Authenticator #62/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[07:54:37] [Server thread/INFO]: System chat: nguyennVu joined the game
+[07:54:37] [Server thread/INFO]: nguyennVu[/123.31.207.92:59596] logged in with entity id 729805 at ([minecraft:overworld]53.72670266992523, 72.0, -38.446389543288454)
+[07:54:37] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[07:54:37] [Server thread/INFO]: System chat: nguyennVu left the game
+[07:55:53] [User Authenticator #63/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[07:55:54] [Server thread/INFO]: System chat: nguyennVu joined the game
+[07:55:54] [Server thread/INFO]: nguyennVu[/123.31.207.92:59616] logged in with entity id 730275 at ([minecraft:overworld]53.72670266992523, 72.0, -38.446389543288454)
+[07:57:23] [User Authenticator #64/WARN]: [LuckPerms] LuckPerms already has data for player 'NguyennVu' - but this data is stored under a different UUID.
+[07:57:23] [User Authenticator #64/WARN]: [LuckPerms] 'NguyennVu' has previously used the unique ids [dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b] but is now connecting with 'd1927256-bcf8-384f-93ac-3ecc3abc212c'
+[07:57:23] [User Authenticator #64/WARN]: [LuckPerms] The UUID the player is connecting with now is NOT Mojang-assigned (type 3). This implies that THIS server is not authenticating correctly, but one (or more) of the other servers/proxies in the network are.
+[07:57:23] [User Authenticator #64/WARN]: [LuckPerms] If you're using BungeeCord/Velocity, please ensure that IP-Forwarding is setup correctly on all of your backend servers!
+[07:57:23] [User Authenticator #64/WARN]: [LuckPerms] See here for more info: https://luckperms.net/wiki/Network-Installation#pre-setup
+[07:57:23] [User Authenticator #64/INFO]: UUID of player NguyennVu is d1927256-bcf8-384f-93ac-3ecc3abc212c
+[07:57:24] [Server thread/INFO]: System chat: NguyennVu joined the game
+[07:57:24] [Server thread/INFO]: NguyennVu[/123.31.207.92:59633] logged in with entity id 731497 at ([minecraft:overworld]-63.13209340705805, 72.0, -57.031824255844974)
+[07:58:21] [NetherNet Built-in Signaling-5-1/INFO]: [Geyser-Spigot] Player connected with username Karimewo (2225)
+[07:58:21] [localSession-8-1/INFO]: [Geyser-Spigot] Karimewo (logged in as: Karimewo) has connected to the Java server
+[07:58:22] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Karimewo joined (UUID: 00000000-0000-0000-0009-01f84c1e03aa)
+[07:58:22] [Server thread/INFO]: System chat: .Karimewo joined the game
+[07:58:22] [Server thread/INFO]: .Karimewo[/123.31.207.92:0] logged in with entity id 732134 at ([minecraft:overworld]103.918526, 67.5, -79.88464)
+[07:58:47] [Server thread/INFO]: NguyennVu issued server command: /laymenu
+[07:58:47] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /essentials:give NguyennVu clock 1 name:&b&lMenu_12a6_Sever
+[07:58:47] [Server thread/INFO]: Gửi 1 của clock đến NguyennVu.
+[07:58:50] [Server thread/INFO]: NguyennVu issued server command: /tpagui
+[07:58:57] [Server thread/INFO]: NguyennVu issued server command: /tpagui
+[07:59:13] [Server thread/INFO]: NguyennVu issued server command: /tpagui
+[07:59:27] [Server thread/INFO]: NguyennVu issued server command: /tpagui
+[07:59:34] [Server thread/INFO]: NguyennVu issued server command: /spawn
+[08:00:30] [Server thread/INFO]: NguyennVu issued server command: /spawn
+[08:00:42] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /broadcast &4☠ &cNguyennVu &fđã gục ngã trong thế giới &4Hardcore Cực Khó&f!
+[08:00:42] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to .Kunn149
+[08:00:42] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to nguyennVu
+[08:00:42] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to NguyennVu
+[08:00:42] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to .Karimewo
+[08:00:42] [Server thread/INFO]: System chat: NguyennVu fell from a high place
+[08:00:44] [Server thread/INFO]: System chat: Applied effect Weakness to NguyennVu
+[08:00:44] [Server thread/INFO]: System chat: Applied effect Slowness to NguyennVu
+[08:00:44] [Server thread/INFO]: System chat: Applied effect Hunger to NguyennVu
+[08:00:44] [Server thread/INFO]: System chat: Applied effect Darkness to NguyennVu
+[08:01:56] [Server thread/INFO]: System chat: Applied effect Slowness to .Karimewo
+[08:01:56] [Server thread/INFO]: System chat: Applied effect Weakness to .Karimewo
+[08:02:51] [Server thread/INFO]: System chat: Applied effect Slowness to NguyennVu
+[08:02:51] [Server thread/INFO]: System chat: Applied effect Weakness to NguyennVu
+[08:02:59] [Server thread/INFO]: .Karimewo issued server command: /home
+[08:03:05] [Server thread/INFO]: System chat: nguyennVu has reached the goal [Sky's the Limit]
+[08:03:09] [Server thread/INFO]: NguyennVu lost connection: Disconnected
+[08:03:09] [Server thread/INFO]: System chat: NguyennVu left the game
+[08:03:23] [Server thread/INFO]: System chat: nguyennVu has completed the challenge [Cover Me in Debris]
+[08:03:23] [Server thread/INFO]: System chat: nguyennVu has made the advancement [Cover Me with Diamonds]
+[08:04:17] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[08:04:17] [Server thread/INFO]: System chat: nguyennVu left the game
+[08:05:30] [NetherNet Built-in Signaling-5-4/INFO]: [Geyser-Spigot] Kunn149 has disconnected from the Java server because of §rBedrock client disconnected
+[08:05:30] [Geyser Spigot connection thread-7-1/INFO]: [floodgate] Floodgate player logged in as .Kunn149 disconnected
+[08:05:30] [Server thread/INFO]: .Kunn149 lost connection: Disconnected
+[08:05:30] [Server thread/INFO]: System chat: .Kunn149 left the game
+[08:05:37] [NetherNet Built-in Signaling-5-1/INFO]: [Geyser-Spigot] Karimewo has disconnected from the Java server because of §rBedrock client timed out
+[08:05:37] [Geyser Spigot connection thread-7-2/INFO]: [floodgate] Floodgate player logged in as .Karimewo disconnected
+[08:05:37] [Server thread/INFO]: .Karimewo lost connection: Disconnected
+[08:05:37] [Server thread/INFO]: System chat: .Karimewo left the game
+[10:33:47] [NetherNet Built-in Signaling-5-2/INFO]: [Geyser-Spigot] Player connected with username tni06 (2225)
+[10:33:47] [localSession-8-2/INFO]: [Geyser-Spigot] tni06 (logged in as: tni06) has connected to the Java server
+[10:33:49] [Server thread/INFO]: [floodgate] Floodgate player logged in as .tni06 joined (UUID: 00000000-0000-0000-0009-01fb10c11b6a)
+[10:33:49] [Server thread/WARN]: [floodgate] Missing locale file: vi_VN
+[10:33:49] [Server thread/INFO]: System chat: .tni06 joined the game
+[10:33:49] [Server thread/INFO]: .tni06[/123.31.207.92:0] logged in with entity id 744785 at ([minecraft:overworld]59.2016, 72.0, -61.943188)
+[10:36:06] [NetherNet Built-in Signaling-5-2/INFO]: [Geyser-Spigot] tni06 has disconnected from the Java server because of §rBedrock client disconnected
+[10:36:06] [Geyser Spigot connection thread-7-3/INFO]: [floodgate] Floodgate player logged in as .tni06 disconnected
+[10:36:06] [Server thread/INFO]: .tni06 lost connection: Disconnected
+[10:36:06] [Server thread/INFO]: System chat: .tni06 left the game
+[10:37:22] [NetherNet Built-in Signaling-5-3/WARN]: [org.cloudburstmc.netty.channel.nethernet.NetherNetServerChannel] NNhaTramAnh could not connect over NetherNet: no network path to this server was found. Their device needs to reach UDP port 25115 on one of the addresses this server advertises.
+[11:23:46] [User Authenticator #65/INFO]: UUID of player taibui is e162a0dd-b2f3-381b-b2a8-07f86e26b747
+[11:23:47] [Server thread/INFO]: System chat: taibui joined the game
+[11:23:47] [Server thread/INFO]: taibui[/123.31.207.92:54346] logged in with entity id 745621 at ([minecraft:overworld]-13.102352414642516, 85.5, -69.04037604196729)
+[11:24:50] [Server thread/INFO]: taibui lost connection: Disconnected
+[11:24:50] [Server thread/INFO]: System chat: taibui left the game
+[11:43:08] [NetherNet Built-in Signaling-5-4/INFO]: [Geyser-Spigot] Player connected with username NNhaTramAnh (2225)
+[11:43:08] [localSession-8-3/INFO]: [Geyser-Spigot] NNhaTramAnh (logged in as: NNhaTramAnh) has connected to the Java server
+[11:43:09] [Server thread/INFO]: System chat: The base value for attribute Max Health for entity .NNhaTramAnh set to 8.0
+[11:43:09] [Server thread/INFO]: System chat: The base value for attribute Max Health for entity .NNhaTramAnh set to 8.0
+[11:43:09] [Server thread/INFO]: System chat: The base value for attribute Attack Damage for entity .NNhaTramAnh set to 0.6
+[11:43:09] [Server thread/INFO]: System chat: The base value for attribute Jump Strength for entity .NNhaTramAnh set to 0.41
+[11:43:09] [Server thread/INFO]: [floodgate] Floodgate player logged in as .NNhaTramAnh joined (UUID: 00000000-0000-0000-0009-01ffcb12d600)
+[11:43:09] [Server thread/INFO]: System chat: .NNhaTramAnh joined the game
+[11:43:09] [Server thread/INFO]: .NNhaTramAnh[/27.74.63.85:0] logged in with entity id 746316 at ([minecraft:overworld]-15.5, 78.0, -34.5)
+[11:43:09] [Server thread/WARN]: [EssentialsSpawn] Bộ dụng cụ này không tồn tại.
+[11:47:38] [Async Chat Thread - #187/INFO]: [Not Secure] .NNhaTramAnh » cc
+[11:48:08] [Server thread/WARN]: .NNhaTramAnh moved wrongly!
+[11:49:34] [NetherNet Built-in Signaling-5-4/INFO]: [Geyser-Spigot] NNhaTramAnh has disconnected from the Java server because of §rBedrock client timed out
+[11:49:34] [Geyser Spigot connection thread-7-4/INFO]: [floodgate] Floodgate player logged in as .NNhaTramAnh disconnected
+[11:49:34] [Server thread/INFO]: .NNhaTramAnh lost connection: Disconnected
+[11:49:34] [Server thread/INFO]: System chat: .NNhaTramAnh left the game
+[12:03:22] [NetherNet Built-in Signaling-5-1/INFO]: [Geyser-Spigot] Player connected with username NNhaTramAnh (2225)
+[12:03:22] [localSession-8-4/INFO]: [Geyser-Spigot] NNhaTramAnh (logged in as: NNhaTramAnh) has connected to the Java server
+[12:03:23] [Server thread/INFO]: [floodgate] Floodgate player logged in as .NNhaTramAnh joined (UUID: 00000000-0000-0000-0009-01ffcb12d600)
+[12:03:23] [Server thread/INFO]: System chat: .NNhaTramAnh joined the game
+[12:03:23] [Server thread/INFO]: .NNhaTramAnh[/27.74.63.85:0] logged in with entity id 748024 at ([minecraft:overworld]22.393837, 73.0, -44.69998998807907)
+[12:04:30] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /broadcast &4☠ &c.NNhaTramAnh &fđã gục ngã trong thế giới &4Hardcore Cực Khó&f!
+[12:04:30] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to .NNhaTramAnh
+[12:04:30] [Server thread/INFO]: System chat: .NNhaTramAnh was poked to death by a sweet berry bush
+[12:04:33] [Server thread/INFO]: System chat: Applied effect Weakness to .NNhaTramAnh
+[12:04:33] [Server thread/INFO]: System chat: Applied effect Slowness to .NNhaTramAnh
+[12:04:33] [Server thread/INFO]: System chat: Applied effect Hunger to .NNhaTramAnh
+[12:04:33] [Server thread/INFO]: System chat: Applied effect Darkness to .NNhaTramAnh
+[12:05:47] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /broadcast &4☠ &c.NNhaTramAnh &fđã gục ngã trong thế giới &4Hardcore Cực Khó&f!
+[12:05:47] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to .NNhaTramAnh
+[12:05:47] [Server thread/INFO]: System chat: .NNhaTramAnh was slain by Zombie
+[12:05:52] [Server thread/INFO]: System chat: Applied effect Weakness to .NNhaTramAnh
+[12:05:52] [Server thread/INFO]: System chat: Applied effect Slowness to .NNhaTramAnh
+[12:05:52] [Server thread/INFO]: System chat: Applied effect Hunger to .NNhaTramAnh
+[12:05:52] [Server thread/INFO]: System chat: Applied effect Darkness to .NNhaTramAnh
+[12:06:32] [Server thread/INFO]: System chat: .NNhaTramAnh has made the advancement [Sweet Dreams]
+[12:09:21] [NetherNet Built-in Signaling-5-1/INFO]: [Geyser-Spigot] NNhaTramAnh has disconnected from the Java server because of §rBedrock client disconnected
+[12:09:21] [Geyser Spigot connection thread-7-1/INFO]: [floodgate] Floodgate player logged in as .NNhaTramAnh disconnected
+[12:09:21] [Server thread/INFO]: .NNhaTramAnh lost connection: Disconnected
+[12:09:21] [Server thread/INFO]: System chat: .NNhaTramAnh left the game
+[12:33:22] [User Authenticator #66/INFO]: UUID of player Binchandi is da028ad1-4901-3f10-be32-b7160ef93238
+[12:33:22] [Server thread/INFO]: System chat: Binchandi joined the game
+[12:33:22] [Server thread/INFO]: Binchandi[/116.110.41.180:34877] logged in with entity id 749896 at ([minecraft:overworld]-160.30000001192093, 90.5625, 1929.4275030661624)
+[12:38:09] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:09] [Server thread/INFO]: System chat: Saved the game
+[12:38:14] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:14] [Server thread/INFO]: System chat: Saved the game
+[12:38:18] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:18] [Server thread/INFO]: System chat: Saved the game
+[12:38:23] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:23] [Server thread/INFO]: System chat: Saved the game
+[12:38:28] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:28] [Server thread/INFO]: System chat: Saved the game
+[12:38:33] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:33] [Server thread/INFO]: System chat: Saved the game
+[12:38:35] [Server thread/INFO]: Binchandi lost connection: Disconnected
+[12:38:35] [Server thread/INFO]: System chat: Binchandi left the game
+[12:38:38] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:38] [Server thread/INFO]: System chat: Saved the game
+[12:38:44] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:38:44] [Server thread/INFO]: System chat: Saved the game
+[12:39:39] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /item replace entity Binchandi container.30 with minecraft:heavy_core 1
+[12:39:39] [Server thread/INFO]: Lỗi: Chỉ người chơi trong trò chơi có thể dùng item.
+[12:40:28] [User Authenticator #67/INFO]: UUID of player Binchandi is da028ad1-4901-3f10-be32-b7160ef93238
+[12:40:29] [Server thread/INFO]: System chat: Binchandi joined the game
+[12:40:29] [Server thread/INFO]: Binchandi[/116.110.41.180:33839] logged in with entity id 752289 at ([minecraft:overworld]-169.45401551821215, 91.0, 1910.09139711735)
+[12:41:03] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:03] [Server thread/INFO]: System chat: Saved the game
+[12:41:04] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[12:41:04] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[12:41:08] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:08] [Server thread/INFO]: System chat: Saved the game
+[12:41:11] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:11] [Server thread/INFO]: System chat: Saved the game
+[12:41:12] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /item replace entity Binchandi container.30 with minecraft:heavy_core 1
+[12:41:12] [Server thread/INFO]: Lỗi: Chỉ người chơi trong trò chơi có thể dùng item.
+[12:41:13] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:13] [Server thread/INFO]: System chat: Saved the game
+[12:41:16] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:16] [Server thread/INFO]: System chat: Saved the game
+[12:41:21] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:21] [Server thread/INFO]: System chat: Saved the game
+[12:41:25] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[12:41:25] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[12:41:27] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:27] [Server thread/INFO]: System chat: Saved the game
+[12:41:31] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:41:31] [Server thread/INFO]: System chat: Saved the game
+[12:41:53] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /item replace entity Binchandi container.30 with minecraft:heavy_core 1
+[12:41:53] [Server thread/INFO]: Lỗi: Chỉ người chơi trong trò chơi có thể dùng item.
+[12:42:41] [Server thread/INFO]: System chat: Can't find element 'minecraft:inventory.30' in registry 'minecraft:slot_source'
+...ventory.30 with minecraft:heavy_core 1<--[HERE]
+[12:43:10] [Server thread/INFO]: System chat: Replaced 1 slot(s) on Binchandi with [Heavy Core]
+[12:43:18] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:18] [Server thread/INFO]: System chat: Saved the game
+[12:43:23] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:23] [Server thread/INFO]: System chat: Saved the game
+[12:43:28] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:28] [Server thread/INFO]: System chat: Saved the game
+[12:43:33] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:33] [Server thread/INFO]: System chat: Saved the game
+[12:43:36] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:36] [Server thread/INFO]: System chat: Saved the game
+[12:43:41] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:41] [Server thread/INFO]: System chat: Saved the game
+[12:43:46] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:46] [Server thread/INFO]: System chat: Saved the game
+[12:43:52] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:52] [Server thread/INFO]: System chat: Saved the game
+[12:43:56] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:43:56] [Server thread/INFO]: System chat: Saved the game
+[12:44:01] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:44:01] [Server thread/INFO]: System chat: Saved the game
+[12:44:06] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:44:06] [Server thread/INFO]: System chat: Saved the game
+[12:44:11] [Server thread/INFO]: System chat: Saving the game (this may take a moment!)
+[12:44:11] [Server thread/INFO]: System chat: Saved the game
+[12:44:27] [Server thread/INFO]: Binchandi lost connection: Disconnected
+[12:44:27] [Server thread/INFO]: System chat: Binchandi left the game
+[12:46:27] [NetherNet Built-in Signaling-5-2/INFO]: [Geyser-Spigot] Player connected with username Karimewo (2225)
+[12:46:27] [localSession-8-1/INFO]: [Geyser-Spigot] Karimewo (logged in as: Karimewo) has connected to the Java server
+[12:46:28] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Karimewo joined (UUID: 00000000-0000-0000-0009-01f84c1e03aa)
+[12:46:28] [Server thread/WARN]: [floodgate] Missing locale file: vi_VN
+[12:46:28] [Server thread/INFO]: System chat: .Karimewo joined the game
+[12:46:28] [Server thread/INFO]: .Karimewo[/116.110.41.12:0] logged in with entity id 753354 at ([minecraft:overworld]115.930115, 77.0, -79.67577)
+[12:47:39] [User Authenticator #68/INFO]: UUID of player trong_an is 75375d37-dda0-3f76-8205-a825adb82118
+[12:47:41] [Server thread/INFO]: System chat: trong_an joined the game
+[12:47:41] [Server thread/INFO]: trong_an[/14.191.70.125:18774] logged in with entity id 754041 at ([minecraft:overworld]79.70147178497581, 60.0, -127.62562533843627)
+[12:48:49] [Server thread/INFO]: .Karimewo issued server command: /tpagui
+[12:48:50] [Server thread/WARN]: [TpaGui] Error processing form response: For input string: ""
+[12:53:22] [Server thread/INFO]: System chat: trong_an has made the advancement [What a Deal!]
+[12:57:16] [User Authenticator #69/INFO]: UUID of player Binchandi is da028ad1-4901-3f10-be32-b7160ef93238
+[12:57:17] [Server thread/INFO]: System chat: Binchandi joined the game
+[12:57:17] [Server thread/INFO]: Binchandi[/116.110.41.180:2686] logged in with entity id 756151 at ([minecraft:overworld]-169.4430858557677, 91.0, 1909.8967730562906)
+[12:57:23] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[12:57:23] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[12:57:31] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[12:57:31] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[12:58:46] [Async Chat Thread - #189/INFO]: [Not Secure] trong_an » thu tram anh no vo chua
+[12:58:57] [Server thread/INFO]: .Karimewo issued server command: /tpagui
+[12:58:58] [Server thread/WARN]: [TpaGui] Error processing form response: For input string: ""
+[12:59:08] [Async Chat Thread - #189/INFO]: [Not Secure] .Karimewo » chua
+[12:59:32] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[12:59:32] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[13:00:18] [Async Chat Thread - #191/INFO]: [Not Secure] trong_an » hiep cho it slime di m du ma
+[13:01:34] [User Authenticator #70/WARN]: [LuckPerms] LuckPerms already has data for player 'nguyennVu' - but this data is stored under a different UUID.
+[13:01:34] [User Authenticator #70/WARN]: [LuckPerms] 'nguyennVu' has previously used the unique ids [d1927256-bcf8-384f-93ac-3ecc3abc212c] but is now connecting with 'dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b'
+[13:01:34] [User Authenticator #70/WARN]: [LuckPerms] The UUID the player is connecting with now is NOT Mojang-assigned (type 3). This implies that THIS server is not authenticating correctly, but one (or more) of the other servers/proxies in the network are.
+[13:01:34] [User Authenticator #70/WARN]: [LuckPerms] If you're using BungeeCord/Velocity, please ensure that IP-Forwarding is setup correctly on all of your backend servers!
+[13:01:34] [User Authenticator #70/WARN]: [LuckPerms] See here for more info: https://luckperms.net/wiki/Network-Installation#pre-setup
+[13:01:34] [User Authenticator #70/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[13:01:35] [Server thread/INFO]: System chat: nguyennVu joined the game
+[13:01:35] [Server thread/INFO]: nguyennVu[/116.110.41.98:53184] logged in with entity id 758315 at ([minecraft:overworld]-21.32260240801011, 72.0, -106.58868621478489)
+[13:01:52] [Async Chat Thread - #193/INFO]: [Not Secure] trong_an » vu oi cho lai 3 con dan lang di vu
+[13:02:27] [Server thread/INFO]: trong_an issued server command: /home far
+[13:03:34] [Server thread/INFO]: Binchandi lost connection: Disconnected
+[13:03:34] [Server thread/INFO]: System chat: Binchandi left the game
+[13:03:42] [Async Chat Thread - #195/INFO]: [Not Secure] trong_an » ok
+[13:03:44] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[13:03:44] [Server thread/INFO]: System chat: nguyennVu left the game
+[13:04:48] [User Authenticator #71/INFO]: UUID of player Binchandi is da028ad1-4901-3f10-be32-b7160ef93238
+[13:04:49] [Server thread/INFO]: System chat: Binchandi joined the game
+[13:04:49] [Server thread/INFO]: Binchandi[/116.110.41.180:13933] logged in with entity id 759802 at ([minecraft:overworld]-160.05700817991362, 88.0, 1909.503991108924)
+[13:06:22] [Server thread/INFO]: Binchandi issued server command: /menu
+[13:06:23] [Server thread/INFO]: Binchandi issued server command: /home
+[13:06:40] [User Authenticator #72/INFO]: UUID of player nguyennVu is dc4a9b8f-16ab-31d2-b0ed-9198abe53d2b
+[13:06:41] [Server thread/INFO]: System chat: nguyennVu joined the game
+[13:06:41] [Server thread/INFO]: nguyennVu[/116.110.41.98:23907] logged in with entity id 761997 at ([minecraft:overworld]-8.195898970041434, 72.0, -58.4708463063106)
+[13:07:20] [Server thread/INFO]: trong_an issued server command: /back
+[13:08:25] [Server thread/INFO]: nguyennVu issued server command: /laymenu
+[13:08:25] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /essentials:give nguyennVu clock 1 name:&b&lMenu_12a6_Sever
+[13:08:25] [Server thread/INFO]: Gửi 1 của clock đến nguyennVu.
+[13:08:36] [Server thread/INFO]: nguyennVu issued server command: /tpagui
+[13:08:49] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /broadcast &4☠ &cBinchandi &fđã gục ngã trong thế giới &4Hardcore Cực Khó&f!
+[13:08:49] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to .Karimewo
+[13:08:49] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to trong_an
+[13:08:49] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to Binchandi
+[13:08:49] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to nguyennVu
+[13:08:49] [Server thread/INFO]: System chat: Binchandi fell from a high place
+[13:08:50] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[13:08:50] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[13:08:50] [Server thread/INFO]: System chat: Applied effect Hunger to Binchandi
+[13:08:50] [Server thread/INFO]: System chat: Applied effect Darkness to Binchandi
+[13:08:53] [Server thread/INFO]: Binchandi issued server command: /back
+[13:09:16] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /broadcast &4☠ &cBinchandi &fđã gục ngã trong thế giới &4Hardcore Cực Khó&f!
+[13:09:16] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to .Karimewo
+[13:09:16] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to trong_an
+[13:09:16] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to nguyennVu
+[13:09:16] [Server thread/INFO]: System chat: Played sound minecraft:entity.lightning_bolt.thunder to Binchandi
+[13:09:16] [Server thread/INFO]: System chat: Binchandi was doomed to fall by Iron Golem
+[13:09:18] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[13:09:18] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[13:09:18] [Server thread/INFO]: System chat: Applied effect Hunger to Binchandi
+[13:09:18] [Server thread/INFO]: System chat: Applied effect Darkness to Binchandi
+[13:09:19] [Server thread/INFO]: Binchandi issued server command: /back
+[13:09:26] [Server thread/INFO]: System chat: nguyennVu has made the advancement [Stone Age]
+[13:10:50] [Server thread/INFO]: nguyennVu lost connection: Disconnected
+[13:10:50] [Server thread/INFO]: System chat: nguyennVu left the game
+[13:12:06] [Server thread/INFO]: trong_an issued server command: /điemanh
+[13:12:18] [Server thread/INFO]: trong_an issued server command: /diemdanh
+[13:12:18] [Server thread/INFO]: System chat: Gave 3 [Gold Ingot] to trong_an
+[13:12:33] [Server thread/INFO]: System chat: Applied effect Slowness to Binchandi
+[13:12:33] [Server thread/INFO]: System chat: Applied effect Weakness to Binchandi
+[13:15:48] [Server thread/INFO]: Binchandi issued server command: /menu
+[13:15:49] [Server thread/INFO]: Binchandi issued server command: /home

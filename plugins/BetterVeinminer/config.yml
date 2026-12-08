@@ -1,0 +1,99 @@
+enabled: true
+require-sneak: false
+require-pickaxe: true
+max-blocks: 1
+cooldown-ms: 2000
+blocks-per-tick: 50
+damage-tool: true
+damage-multiplier: 2.0
+limit-by-durability: true
+vanilla-exp: true
+particle-effect: true
+sound-effect: true
+effects:
+  particle-type: BLOCK
+  particle-color: '0xFFFFFF'
+  particle-speed: 1.0
+  completion-sound: BLOCK_STONE_BREAK
+  warning-sound: ENTITY_ITEM_PICKUP
+tier-system:
+  enabled: false
+  tier-2-threshold: 100000
+  tier-3-threshold: 500000
+  tier-4-threshold: 1000000
+  tier-1-max-blocks: 32
+  tier-2-max-blocks: 64
+  tier-3-max-blocks: 128
+  tier-4-max-blocks: 256
+ore-multipliers:
+  enabled: true
+  multipliers:
+    DIAMOND_ORE: 0.4
+    DEEPSLATE_DIAMOND_ORE: 0.5
+    EMERALD_ORE: 0.5
+    DEEPSLATE_EMERALD_ORE: 0.5
+    COAL_ORE: 0.5
+    DEEPSLATE_COAL_ORE: 0.5
+    IRON_ORE: 1.0
+    DEEPSLATE_IRON_ORE: 1.0
+per-ore-cooldowns:
+  enabled: false
+  cooldowns:
+    DIAMOND_ORE: 2000
+    COAL_ORE: 200
+    IRON_ORE: 300
+    EMERALD_ORE: 1500
+permission-levels:
+  bvm.lv2:
+    max-blocks: 2
+  bvm.lv3:
+    max-blocks: 3
+  bvm.lv4:
+    max-blocks: 5
+  bvm.lv5:
+    max-blocks: 8
+  bvm.lv6:
+    max-blocks: 12
+  bvm.lv7:
+    max-blocks: 18
+  bvm.lv8:
+    max-blocks: 26
+  bvm.lv9:
+    max-blocks: 40
+  bvm.lv10:
+    max-blocks: 64
+daily-limits:
+  enabled: false
+  limit-per-day: 10
+messages:
+  veinmine-success: '&a[Khai Thác] &fĐã phá liên hoàn &e{count} &fkhối!'
+  cooldown: '&cVui lòng chờ {time} giây trước khi dùng lại!'
+  tier-up: '§6[VM] §fYou reached §eTier {tier}§f! New max blocks: §e{blocks}'
+  daily-limit: §c[VM] §fDaily limit reached! Come back tomorrow.
+  stats: '§a[VM] Stats: §fBlocks: §e{blocks}§f | Tier: §e{tier}§f | Veinmines: §e{uses}'
+exp-settings:
+  enabled: false
+  base-exp: 10
+  per-extra-block: 5
+  multiply-by-fortune: true
+whitelist-worlds: []
+blacklist-worlds: []
+ore-tags:
+- coal_ores
+- iron_ores
+- copper_ores
+- gold_ores
+- redstone_ores
+- lapis_ores
+- diamond_ores
+- emerald_ores
+- logs
+ore-types:
+- NETHER_QUARTZ_ORE
+- ANCIENT_DEBRIS
+ore-exclude: []
+tool-tags:
+- pickaxes
+- axes
+tool-whitelist: []
+tool-exclude: []

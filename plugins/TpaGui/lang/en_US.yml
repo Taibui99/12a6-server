@@ -1,0 +1,43 @@
+console-list-header: "&aNgười chơi đang online:"
+console-list-format: "&7- &f{player}"
+player-offline: "&cNgười chơi này đã offline!"
+no-players-online: "&cHiện không có bạn nào khác đang online!"
+form-error: "&cLỗi xử lý giao diện, vui lòng thử lại!"
+gui:
+  title: "Dịch Chuyển Tới Bạn - Trang {page}"
+  skull:
+    name: "&6{player}"
+    lore:
+      - "&eChuột trái: Xin bay tới bạn này"
+      - "&eChuột phải: Mời bạn này tới chỗ mình"
+    lore-global:
+      - "&eChuột trái: Xin bay tới bạn này"
+      - "&eChuột phải: Mời bạn này tới chỗ mình"
+      - "&7Server: {server}"
+  navigation:
+    previous-page: "&aTrang Trước"
+    next-page: "&aTrang Sau"
+    back: "&cQuay Lại"
+  error:
+    extract-page-failed: "Không đọc được số trang: {title}"
+form:
+  title: "Dịch Chuyển Tới Bạn Bè"
+  player-select: "Chọn người chơi"
+  action:
+    tpa: "Xin bay tới bạn này"
+    tpahere: "Mời bạn này tới chỗ mình"
+    back: "Quay lại"
+  request:
+    title: "Lời Mời Dịch Chuyển"
+    content-to: "§e{player} §fmuốn dịch chuyển tới chỗ của bạn"
+    content-here: "§e{player} §fmuốn mời bạn dịch chuyển tới chỗ họ"
+    accept: "§aĐồng Ý"
+    deny: "§cTừ Chối"
+    accepted: "&aBạn đã đồng ý lời mời của &e{player}"
+    denied: "&cBạn đã từ chối lời mời của &e{player}"
+    closed: "&7Bạn đã đóng bảng lời mời của &e{player}"
+messages:
+  tpa-request-notify: "&e{player} &7muốn bay tới chỗ bạn, gõ &e/tpaccept &7để đồng ý"
+  tpahere-request-notify: "&e{player} &7mời bạn bay tới chỗ họ, gõ &e/tpaccept &7để đồng ý"
+update-available: "&7[&bTpaGui&7] &aĐã có bản mới: &e{latest}"
+update-latest: "&7[&bTpaGui&7] &aĐang dùng bản mới nhất: &e{version}"

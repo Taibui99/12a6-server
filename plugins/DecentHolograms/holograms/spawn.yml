@@ -1,0 +1,26 @@
+location: world:-16.000:79.500:-23.000
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#38BDF8&l✦ CHÀO MỪNG ĐẾN VỚI 12a6 Sever ✦'
+    height: 0.35
+  - content: '&7Server sinh tồn Java & Bedrock cho cả lớp'
+    height: 0.3
+  - content: ''
+    height: 0.25
+  - content: '&e▸ Gõ &b/menu &eđể mở bảng tiện ích nhanh'
+    height: 0.3
+  - content: '&e▸ Gõ &b/sethome &eđể lưu nhà &7| &b/home &eđể về nhà'
+    height: 0.3
+  - content: '&e▸ Gõ &b/tpa <tên> &eđể dịch chuyển tới bạn bè'
+    height: 0.3
+  - content: ''
+    height: 0.25
+  - content: '&aChúc cả lớp chơi game thật vui vẻ!'
+    height: 0.3
+  actions: {}

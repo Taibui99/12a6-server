@@ -1,0 +1,10 @@
+kits:
+  tantu:
+    delay: -1
+    items:
+      - stone_sword 1 name:&aKiếm_Tân_Thủ
+      - stone_pickaxe 1 name:&aCúp_Tân_Thủ
+      - stone_axe 1 name:&aRìu_Tân_Thủ
+      - bread 16
+      - torch 16
+      - clock 1 name:&b&lMenu_12a6_Sever

@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 113.174.33.195
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796485048972
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796622878695
+  login: 1796620542175
+money: '0'
+last-account-name: cattien2811
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -1853.3164912189523
+  y: 80.0
+  z: 3553.6956683849
+  yaw: 175.20973205566406
+  pitch: 33.818824768066406
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 6.362843701798482
+  y: 76.24888512212787
+  z: -69.69999998807907
+  yaw: 123.1181640625
+  pitch: 11.91138744354248
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: -8.1321341503579
+    y: 73.0
+    z: -70.79758759322242
+    yaw: -92.90106201171875
+    pitch: 14.559475898742676

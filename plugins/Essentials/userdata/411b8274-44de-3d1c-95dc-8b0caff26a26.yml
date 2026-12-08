@@ -1,0 +1,41 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 123.31.207.92
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796441016481
+  login: 1796439816138
+  kits:
+    tantu: 1796440399411
+money: '0'
+last-account-name: thethuan
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 16.603992807073073
+  y: 72.0
+  z: -41.74361252343328
+  yaw: 43.70276641845703
+  pitch: 18.808292388916016
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 74.56044120104531
+  y: 86.0
+  z: -15.162730736459794
+  yaw: -52.560302734375
+  pitch: -1.8767510652542114

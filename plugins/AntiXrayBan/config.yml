@@ -1,0 +1,19 @@
+# AntiXrayBan - Phát hiện X-Ray chính xác cao (chỉ tính các mạch quặng BỊ CHÔN VÙI hoàn toàn trong đá)
+# Người đi hang bình thường thấy quặng lộ thiên sẽ KHÔNG bị ban nhầm!
+
+window-seconds: 180
+min-y-level: 40
+same-vein-distance: 5.0
+ignore-op: true
+auto-ban: False
+only-count-buried-veins: true
+
+# Số mạch quặng BỊ CHÔN VÙI tách biệt trong khoảng window-seconds trước khi BAN
+thresholds:
+  diamond: 3
+  debris: 3
+  emerald: 3
+
+ban-command: "ban {player} [Anti-Xray] Phát hiện đào thẳng vào quặng ẩn (X-Ray)!"
+broadcast-ban: "§c§l[Anti-Xray] §e{player} §fđã bị §4BAN §fvì phát hiện sử dụng X-Ray!"
+warn-staff: "§e[Anti-Xray Cảnh Báo] §f{player} vừa đào §c{count}/{limit} §fmạch {ore} ẩn trong {window}s!"

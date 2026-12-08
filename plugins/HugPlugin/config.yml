@@ -1,0 +1,20 @@
+# HugPlugin configuration
+# Marriages, heart colors, heart symbols, timestamps, PvP state, and hug stats are stored here
+
+
+hug:
+  regenerationEnabled: true
+
+coupleCommands:
+  enabled: true
+  mode: configured_pair
+  playerOne: ''
+  playerTwo: ''
+
+# Legacy alias kept for backward compatibility
+privateCommands:
+  enabled: true
+  playerOne: ''
+  playerTwo: ''
+hugStats:
+  00000000-0000-0000-0009-01f442192ad8: 1

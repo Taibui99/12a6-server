@@ -1,0 +1,95 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stone_axe": 65,
+      "minecraft:rotten_flesh": 1,
+      "minecraft:stone_sword": 49,
+      "minecraft:lava_bucket": 3,
+      "minecraft:water_bucket": 1,
+      "minecraft:bucket": 4,
+      "minecraft:tropical_fish_bucket": 1,
+      "minecraft:stone_pickaxe": 24,
+      "minecraft:dirt": 10,
+      "minecraft:cobblestone": 4
+    },
+    "minecraft:picked_up": {
+      "minecraft:egg": 4,
+      "minecraft:dirt": 20,
+      "minecraft:light_gray_carpet": 2,
+      "minecraft:stick": 7,
+      "minecraft:cobblestone": 1,
+      "minecraft:bucket": 2,
+      "minecraft:bone": 2,
+      "minecraft:arrow": 1,
+      "minecraft:oak_sapling": 9,
+      "minecraft:iron_ingot": 41,
+      "minecraft:cherry_log": 21,
+      "minecraft:rotten_flesh": 4,
+      "minecraft:tuff": 1,
+      "minecraft:oak_log": 41,
+      "minecraft:white_carpet": 2,
+      "minecraft:birch_planks": 14,
+      "minecraft:birch_stairs": 2
+    },
+    "minecraft:crafted": {
+      "minecraft:stone_sword": 1,
+      "minecraft:stick": 8,
+      "minecraft:stone_axe": 1,
+      "minecraft:oak_planks": 40,
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:bucket": 2
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 11020,
+      "minecraft:walk_one_cm": 273651,
+      "minecraft:leave_game": 8,
+      "minecraft:walk_under_water_one_cm": 3008,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 1820,
+      "minecraft:play_time": 71154,
+      "minecraft:damage_dealt": 861,
+      "minecraft:jump": 195,
+      "minecraft:time_since_death": 11000,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 15265,
+      "minecraft:open_chest": 10,
+      "minecraft:fall_one_cm": 4581,
+      "minecraft:total_world_time": 71154,
+      "minecraft:fly_one_cm": 698,
+      "minecraft:walk_on_water_one_cm": 313,
+      "minecraft:crouch_one_cm": 73,
+      "minecraft:sneak_time": 3018,
+      "minecraft:deaths": 9,
+      "minecraft:player_kills": 1
+    },
+    "minecraft:mined": {
+      "minecraft:cherry_log": 21,
+      "minecraft:birch_stairs": 2,
+      "minecraft:dirt": 9,
+      "minecraft:chest": 1,
+      "minecraft:grass_block": 16,
+      "minecraft:cobblestone": 2,
+      "minecraft:cobbled_deepslate": 2,
+      "minecraft:short_grass": 2,
+      "minecraft:tuff": 1,
+      "minecraft:oak_leaves": 1,
+      "minecraft:crafting_table": 1,
+      "minecraft:leaf_litter": 3,
+      "minecraft:oak_log": 13,
+      "minecraft:birch_planks": 29
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 2,
+      "minecraft:spider": 1,
+      "minecraft:drowned": 1,
+      "minecraft:zombie": 4
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 2
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,6 @@
+&8&m------------------------------------------
+&b&l  ✦ CHÀO MỪNG {PLAYER} ĐẾN 12a6 Sever ✦
+&7  Server hỗ trợ cả Java & Bedrock!
+&e  • &fGõ &b/welcome &fđể mở lại bảng chào mừng & nhận quà
+&e  • &fGõ &b/menu &fđể mở bảng tiện ích (/home, /spawn, /tpa)
+&8&m------------------------------------------

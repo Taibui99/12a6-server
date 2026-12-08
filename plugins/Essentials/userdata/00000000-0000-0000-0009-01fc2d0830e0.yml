@@ -1,0 +1,56 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 123.31.207.92
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796629953867
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796630175433
+  login: 1796629748487
+money: '0'
+last-account-name: .HuyQdz4189
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -378.43884
+  y: -34.0
+  z: -410.1685
+  yaw: 55.768310546875
+  pitch: 51.24725341796875
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -89.1233
+  y: 77.0
+  z: -43.703552
+  yaw: 137.4271240234375
+  pitch: 9.1451416015625
+homes:
+  fram:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: 265.59735
+    y: 153.0
+    z: -384.73236
+    yaw: -122.62451171875
+    pitch: 17.289443969726562
+  m_a:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: 171.06813
+    y: 64.0
+    z: -142.931
+    yaw: -114.88177490234375
+    pitch: 19.2056884765625

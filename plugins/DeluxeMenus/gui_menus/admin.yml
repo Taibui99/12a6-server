@@ -1,0 +1,305 @@
+menu_title: '&c&l✦ BẢNG ADMIN 12a6 Sever ✦'
+open_command:
+  - admin
+  - quanly
+size: 45
+register_command: true
+items:
+  'filler':
+    material: RED_STAINED_GLASS_PANE
+    slots:
+      - 0-9
+      - 17-18
+      - 26-27
+      - 33-38
+      - 41-44
+    display_name: ' '
+
+  # === HANG 2: CHE DO & THE GIOI ===
+  'gmc':
+    material: GRASS_BLOCK
+    slot: 10
+    display_name: '&a&lChế Độ Sáng Tạo'
+    lore:
+      - '&7Chuyển sang Creative'
+    left_click_commands:
+      - '[close]'
+      - '[player] gamemode creative'
+    right_click_commands:
+      - '[close]'
+      - '[player] gamemode creative'
+
+  'gms':
+    material: IRON_SWORD
+    slot: 11
+    display_name: '&e&lChế Độ Sinh Tồn'
+    lore:
+      - '&7Chuyển sang Survival'
+    left_click_commands:
+      - '[close]'
+      - '[player] gamemode survival'
+    right_click_commands:
+      - '[close]'
+      - '[player] gamemode survival'
+
+  'gmsp':
+    material: ENDER_EYE
+    slot: 12
+    display_name: '&b&lChế Độ Khán Giả'
+    lore:
+      - '&7Chuyển sang Spectator đi soi'
+    left_click_commands:
+      - '[close]'
+      - '[player] gamemode spectator'
+    right_click_commands:
+      - '[close]'
+      - '[player] gamemode spectator'
+
+  'day':
+    material: SUNFLOWER
+    slot: 13
+    display_name: '&6&lChỉnh Trời Sáng'
+    lore:
+      - '&7Đổi thời gian thành ban ngày'
+    left_click_commands:
+      - '[close]'
+      - '[console] time set day'
+      - '[message] &a[Admin] &fĐã chỉnh trời sáng!'
+    right_click_commands:
+      - '[close]'
+      - '[console] time set day'
+      - '[message] &a[Admin] &fĐã chỉnh trời sáng!'
+
+  'sun':
+    material: WATER_BUCKET
+    slot: 14
+    display_name: '&3&lTắt Mưa / Bão'
+    lore:
+      - '&7Chuyển thời tiết về nắng đẹp'
+    left_click_commands:
+      - '[close]'
+      - '[console] weather clear'
+      - '[message] &a[Admin] &fĐã tắt mưa!'
+    right_click_commands:
+      - '[close]'
+      - '[console] weather clear'
+      - '[message] &a[Admin] &fĐã tắt mưa!'
+
+  'setspawn':
+    material: COMPASS
+    slot: 15
+    display_name: '&d&lĐặt Spawn Tại Đây'
+    lore:
+      - '&7Đặt /setworldspawn, /setspawn'
+      - '&7và dời chữ nổi về chỗ đứng'
+    left_click_commands:
+      - '[close]'
+      - '[player] setworldspawn'
+      - '[player] setspawn'
+      - '[player] dh move spawn'
+
+  'call_spawn':
+    material: BELL
+    slot: 16
+    display_name: '&e&lGọi Cả Lớp Về Spawn'
+    lore:
+      - '&7Hiện thông báo lớn giữa màn hình'
+      - '&7kèm âm thanh gọi mọi người về Spawn'
+    left_click_commands:
+      - '[close]'
+      - '[console] title @a times 10 80 20'
+      - '[console] title @a subtitle {"text":"Admin đang gọi mọi người về Spawn!","color":"yellow"}'
+      - '[console] title @a title {"text":"TẬP TRUNG SPAWN","color":"aqua","bold":true}'
+      - '[console] execute as @a at @s run playsound minecraft:block.bell.use master @s ~ ~ ~ 1 1'
+
+  # === HANG 3: LUAT GAME & THONG BAO ===
+  'one_sleep':
+    material: RED_BED
+    slot: 19
+    display_name: '&a&lLuật: Ngủ 1 Người'
+    lore:
+      - '&a• Chuột trái: &fBật (1 người ngủ là sáng)'
+      - '&c• Chuột phải: &fTắt (mặc định 100%)'
+    left_click_commands:
+      - '[close]'
+      - '[console] gamerule players_sleeping_percentage 1'
+      - '[message] &a[Admin] &fĐã bật: 1 người ngủ là sáng!'
+    right_click_commands:
+      - '[close]'
+      - '[console] gamerule players_sleeping_percentage 100'
+      - '[message] &e[Admin] &fĐã trả về mặc định 100%!'
+
+  'mob_grief':
+    material: CREEPER_HEAD
+    slot: 20
+    display_name: '&2&lLuật: Chống Creeper Phá Map'
+    lore:
+      - '&a• Chuột trái: &fTắt phá block (false)'
+      - '&c• Chuột phải: &fBật lại bình thường (true)'
+    left_click_commands:
+      - '[close]'
+      - '[console] gamerule mob_griefing false'
+      - '[message] &a[Admin] &fĐã tắt Creeper/Enderman phá block!'
+    right_click_commands:
+      - '[close]'
+      - '[console] gamerule mob_griefing true'
+      - '[message] &e[Admin] &fĐã bật lại mob_griefing!'
+
+  'keep_inv':
+    material: TOTEM_OF_UNDYING
+    slot: 21
+    display_name: '&e&lLuật: Giữ Đồ Khi Chết (3 Thế Giới)'
+    lore:
+      - '&a• Chuột trái: &fBật giữ đồ cả Overworld, Nether, End'
+      - '&c• Chuột phải: &fTắt giữ đồ cả 3 thế giới'
+    left_click_commands:
+      - '[close]'
+      - '[console] execute in minecraft:overworld run gamerule keep_inventory true'
+      - '[console] execute in minecraft:the_nether run gamerule keep_inventory true'
+      - '[console] execute in minecraft:the_end run gamerule keep_inventory true'
+      - '[console] lp group default permission set essentials.keepinv true'
+      - '[message] &a[Admin] &fĐã BẬT giữ đồ khi chết ở cả Overworld, Địa Ngục & The End!'
+    right_click_commands:
+      - '[close]'
+      - '[console] execute in minecraft:overworld run gamerule keep_inventory false'
+      - '[console] execute in minecraft:the_nether run gamerule keep_inventory false'
+      - '[console] execute in minecraft:the_end run gamerule keep_inventory false'
+      - '[console] lp group default permission unset essentials.keepinv'
+      - '[message] &e[Admin] &fĐã TẮT giữ đồ khi chết ở cả 3 thế giới!'
+
+  'difficulty':
+    material: SHIELD
+    slot: 22
+    display_name: '&6&lChỉnh Độ Khó Server'
+    lore:
+      - '&a• Chuột trái: &fBình Thường (Normal)'
+      - '&c• Chuột phải: &fKhó (Hard)'
+    left_click_commands:
+      - '[close]'
+      - '[console] difficulty normal'
+      - '[message] &a[Admin] &fĐã chỉnh độ khó: Bình Thường (Normal)!'
+    right_click_commands:
+      - '[close]'
+      - '[console] difficulty hard'
+      - '[message] &c[Admin] &fĐã chỉnh độ khó: Khó (Hard)!'
+
+  'broadcast_guide':
+    material: WRITABLE_BOOK
+    slot: 23
+    display_name: '&b&lTạo Thông Báo Toàn Server'
+    lore:
+      - '&7Gửi tin nhắn thông báo nổi bật:'
+      - '&e/bc <nội_dung>'
+      - '&7Hoặc hiện chữ lớn giữa màn hình:'
+      - '&e/title @a title {"text":"<chữ>","color":"gold"}'
+    left_click_commands:
+      - '[close]'
+      - '[message] &b[Admin] &fGõ &e/bc &b[Thông Báo] &f<nội_dung> &fđể phát thông báo toàn server!'
+
+  'baotri':
+    material: REDSTONE_TORCH
+    slot: 24
+    display_name: '&c&lBảo Trì Tự Động (60s)'
+    lore:
+      - '&7Đếm ngược 60s -> khóa Whitelist'
+      - '&7-> tự Kick toàn bộ người chơi!'
+    left_click_commands:
+      - '[close]'
+      - '[console] ce call baotri'
+
+  'whitelist':
+    material: IRON_DOOR
+    slot: 25
+    display_name: '&f&lKhóa / Mở Server (Whitelist)'
+    lore:
+      - '&a• Chuột trái: &cBật khóa (whitelist on)'
+      - '&b• Chuột phải: &aMở cửa (whitelist off)'
+    left_click_commands:
+      - '[close]'
+      - '[console] whitelist on'
+      - '[message] &c[Admin] &fĐã BẬT khóa server!'
+    right_click_commands:
+      - '[close]'
+      - '[console] whitelist off'
+      - '[message] &a[Admin] &fĐã MỞ cửa server!'
+
+  # === HANG 4: TELE, SOI DO & THONG SO ===
+  'tp_guide':
+    material: ENDER_PEARL
+    slot: 28
+    display_name: '&d&lTele Người Chơi'
+    lore:
+      - '&e/tp <tên> &7- Bay tới chỗ bạn đó'
+      - '&e/tphere <tên> &7- Kéo bạn đó về chỗ mình'
+      - '&e/tpall &7- Kéo TẤT CẢ về chỗ mình'
+    left_click_commands:
+      - '[close]'
+      - '[message] &d[Tele] &fDùng &e/tp <tên>&f, &e/tphere <tên>&f, hoặc &e/tpall&f!'
+
+  'invsee_guide':
+    material: CHEST
+    slot: 29
+    display_name: '&6&lSoi Túi Đồ & Rương Ender'
+    lore:
+      - '&e/invsee <tên> &7- Mở xem túi đồ của bạn đó'
+      - '&e/endersee <tên> &7- Mở xem Rương Ender'
+    left_click_commands:
+      - '[close]'
+      - '[message] &6[Soi Đồ] &fGõ &e/invsee <tên> &fhoặc &e/endersee <tên>&f để kiểm tra đồ!'
+
+  'whois_guide':
+    material: PAPER
+    slot: 30
+    display_name: '&b&lXem Thông Số Người Chơi'
+    lore:
+      - '&e/whois <tên> &7- Xem máu, tọa độ, IP, ping'
+      - '&e/seen <tên> &7- Xem lần online gần nhất'
+    left_click_commands:
+      - '[close]'
+      - '[message] &b[Thông Số] &fGõ &e/whois <tên> &fhoặc &e/seen <tên>&f!'
+
+  'server_tps':
+    material: CLOCK
+    slot: 31
+    display_name: '&a&lXem Hiệu Năng Server (TPS)'
+    lore:
+      - '&7Kiểm tra độ mượt TPS và RAM server'
+    left_click_commands:
+      - '[close]'
+      - '[player] tps'
+    right_click_commands:
+      - '[close]'
+      - '[player] tps'
+
+  'reload_ui':
+    material: COMMAND_BLOCK
+    slot: 32
+    display_name: '&6&lReload Toàn Bộ UI'
+    lore:
+      - '&7Tải lại TAB, DeluxeMenus,'
+      - '&7ConditionalEvents & DecentHolograms'
+    left_click_commands:
+      - '[close]'
+      - '[console] tab reload'
+      - '[console] dm reload'
+      - '[console] ce reload'
+      - '[console] dh reload'
+      - '[message] &a[Admin] &fĐã tải lại toàn bộ cấu hình UI!'
+
+  'back_menu':
+    material: EMERALD
+    slot: 39
+    display_name: '&a&lVề Menu Chính (/menu)'
+    left_click_commands:
+      - '[openguimenu] main_menu'
+    right_click_commands:
+      - '[openguimenu] main_menu'
+
+  'close':
+    material: BARRIER
+    slot: 40
+    display_name: '&c&lĐóng'
+    left_click_commands:
+      - '[close]'
+    right_click_commands:
+      - '[close]'

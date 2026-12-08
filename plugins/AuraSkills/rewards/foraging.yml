@@ -1,0 +1,111 @@
+patterns:
+- type: stat
+  stat: strength
+  value: 1
+  pattern:
+    interval: 1
+- type: stat
+  stat: toughness
+  value: 1
+  pattern:
+    interval: 2
+levels:
+  2:
+  - type: stat
+    stat: strength
+    value: 1
+  - type: stat
+    stat: luck
+    value: 1
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv2 true
+    display: '&e[Bậc 2/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b2 khối/lần'
+  4:
+  - type: stat
+    stat: strength
+    value: 1
+  - type: stat
+    stat: luck
+    value: 1
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv3 true
+    display: '&e[Bậc 3/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b3 khối/lần'
+  6:
+  - type: stat
+    stat: strength
+    value: 2
+  - type: stat
+    stat: luck
+    value: 1
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv4 true
+    display: '&e[Bậc 4/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b5 khối/lần'
+  8:
+  - type: stat
+    stat: strength
+    value: 2
+  - type: stat
+    stat: luck
+    value: 1
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv5 true
+    display: '&e[Bậc 5/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b8 khối/lần'
+  10:
+  - type: stat
+    stat: strength
+    value: 3
+  - type: stat
+    stat: luck
+    value: 1
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv6 true
+    display: '&e[Bậc 6/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b12 khối/lần'
+  13:
+  - type: stat
+    stat: strength
+    value: 3
+  - type: stat
+    stat: luck
+    value: 1
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv7 true
+    display: '&e[Bậc 7/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b18 khối/lần'
+  16:
+  - type: stat
+    stat: strength
+    value: 4
+  - type: stat
+    stat: luck
+    value: 2
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv8 true
+    display: '&e[Bậc 8/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b26 khối/lần'
+  20:
+  - type: stat
+    stat: strength
+    value: 5
+  - type: stat
+    stat: luck
+    value: 2
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv9 true
+    display: '&e[Bậc 9/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b40 khối/lần'
+  25:
+  - type: stat
+    stat: strength
+    value: 6
+  - type: stat
+    stat: luck
+    value: 3
+  - type: command
+    executor: console
+    command: lp user {player} permission set bvm.lv10 true
+    display: '&e[Bậc 10/10] Mở khóa Chặt Gỗ liên hoàn tối đa &b64 khối/lần'

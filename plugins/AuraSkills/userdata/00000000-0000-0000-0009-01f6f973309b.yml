@@ -1,0 +1,49 @@
+uuid: 00000000-0000-0000-0009-01f6f973309b
+skills:
+  auraskills/fighting:
+    level: 4
+    xp: 730.8000000000014
+  auraskills/alchemy:
+    level: 0
+    xp: 0.0
+  auraskills/defense:
+    level: 5
+    xp: 1883.433298861987
+  auraskills/foraging:
+    level: 5
+    xp: 980.3199999999916
+  auraskills/fishing:
+    level: 6
+    xp: 1596.0
+  auraskills/agility:
+    level: 8
+    xp: 2731.9541799999956
+  auraskills/mining:
+    level: 3
+    xp: 321.6700000000021
+  auraskills/farming:
+    level: 8
+    xp: 3937.1700000000615
+  auraskills/enchanting:
+    level: 1
+    xp: 80.0
+  auraskills/excavation:
+    level: 4
+    xp: 200.15000000000023
+  auraskills/archery:
+    level: 1
+    xp: 7.0
+mana: 23.2
+action_bar:
+  idle: true
+stat_modifiers:
+  '0':
+    name: foraging-valor
+    stat: auraskills/strength
+    operation: ADD
+    value: 1.0
+ability_data:
+  auraskills/first_strike:
+    counter: 23
+  auraskills/xp_convert:
+    xp: 27.38972158604617

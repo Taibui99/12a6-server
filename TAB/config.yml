@@ -1,0 +1,145 @@
+# Cấu hình TAB v6.x tối ưu cho cả Java & Bedrock (PikaMC)
+header-footer:
+  enabled: true
+  designs:
+    default:
+      display-condition: '%world%!=disabledworld'
+      header:
+        - ""
+        - "&#38BDF8&l✦ 12a6 Sever ✦"
+        - "&7Server sinh tồn vui vẻ cho cả lớp"
+        - ""
+      footer:
+        - ""
+        - "&fOnline: &a%online% &8| &fPing: &e%ping%ms &8| &fTPS: &a%tps%"
+        - "&7Gõ &b/menu &7để mở bảng tiện ích nhanh"
+        - ""
+
+tablist-name-formatting:
+  enabled: true
+  anti-override: true
+  disable-condition: '%world%=disabledworld'
+
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  anti-override: true
+  sorting-types:
+    - "GROUPS:admin,loptruong,thanhvien,default"
+    - "PLACEHOLDER_A_TO_Z:%player%"
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+
+playerlist-objective:
+  enabled: true
+  value: "%ping%"
+  fancy-value: "&7%ping%ms"
+  disable-condition: '%world%=disabledworld'
+
+belowname-objective:
+  enabled: true
+  value: "%health%"
+  title: "&c❤"
+  fancy-value: "&c%health% ❤"
+  view-distance: 32
+  disable-condition: '%world%=disabledworld'
+
+prevent-spectator-effect:
+  enabled: false
+
+bossbar:
+  enabled: true
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
+  bars:
+    safezone-bar:
+      style: "PROGRESS"
+      color: "GREEN"
+      progress: "100"
+      display-condition: "%worldguard_region_name%=&a&lSafeZone"
+      text: "&a&l✦ SAFEZONE ✦ &8| &fĐang hồi máu &7• &fOnline: &a%online% &7• &fGiờ: &b%time%"
+    welcome-bar:
+      style: "PROGRESS"
+      color: "BLUE"
+      progress: "100"
+      display-condition: "%worldguard_region_name%!=&a&lSafeZone"
+      text: "%animation:bossbar-tips%"
+
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: true
+  delay-on-join-milliseconds: 500
+  scoreboards:
+    default:
+      title: "&#38BDF8&l✦ 12a6 Sever ✦"
+      lines:
+        - "&8&m--------------------"
+        - "&fNgười chơi: &e%player%"
+        - "&fChức vụ: %luckperms-prefix%"
+        - "&fKhu vực: %worldguard_region_name%"
+        - "&fThế giới: &b%world%"
+        - ""
+        - "&fOnline: &a%online% người"
+        - "&fPing: &e%ping%ms &8| &fTPS: &a%tps%"
+        - "&fGiờ: &7%time%"
+        - ""
+        - "&eGõ &b/menu &eđể mở Menu"
+        - "&8&m--------------------"
+
+layout:
+  enabled: false
+
+ping-spoof:
+  enabled: false
+
+placeholders:
+  date-format: "dd/MM/yyyy"
+  time-format: "HH:mm"
+  time-offset: 0
+  register-tab-expansion: false
+  locale: "vi-VN"
+
+placeholder-output-replacements:
+  "%luckperms-prefix%":
+    "": "&7[Thành Viên]"
+  "%worldguard_region_name%":
+    "spawn": "&a&lSafeZone"
+    "": "&7Hoang dã"
+
+conditions: {}
+
+assign-groups-by-permissions: false
+primary-group-finding-method:
+  from-luckperms: true
+  default-group: "default"
+
+mysql:
+  enabled: false
+
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  "%server_uptime%": 1000
+  "%server_tps_1_colored%": 1000
+  "%player_ping%": 1000
+
+proxy-support:
+  enabled: false
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+  redis:
+    url: "redis://:password@localhost:6379/0"
+  rabbitmq:
+    exchange: "plugin"
+    url: "amqp://guest:guest@localhost:5672/%2F"
+
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true
+
+config-version: 7

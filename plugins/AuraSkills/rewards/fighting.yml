@@ -1,0 +1,111 @@
+patterns:
+- type: stat
+  stat: crit_damage
+  value: 1
+  pattern:
+    interval: 1
+- type: stat
+  stat: regeneration
+  value: 1
+  pattern:
+    interval: 2
+levels:
+  2:
+  - type: stat
+    stat: strength
+    value: 1
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 2.0
+    display: '&c[Bậc 2/10] Tăng tốc độ vung vũ khí lên &e2.0'
+  4:
+  - type: stat
+    stat: strength
+    value: 1
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 2.3
+    display: '&c[Bậc 3/10] Tăng tốc độ vung vũ khí lên &e2.3'
+  6:
+  - type: stat
+    stat: strength
+    value: 2
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 2.6
+    display: '&c[Bậc 4/10] Tăng tốc độ vung vũ khí lên &e2.6'
+  8:
+  - type: stat
+    stat: strength
+    value: 2
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 2.9
+    display: '&c[Bậc 5/10] Tăng tốc độ vung vũ khí lên &e2.9'
+  10:
+  - type: stat
+    stat: strength
+    value: 3
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 3.2
+    display: '&c[Bậc 6/10] Tăng tốc độ vung vũ khí lên &e3.2'
+  13:
+  - type: stat
+    stat: strength
+    value: 3
+  - type: stat
+    stat: crit_damage
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 3.5
+    display: '&c[Bậc 7/10] Tăng tốc độ vung vũ khí lên &e3.5'
+  16:
+  - type: stat
+    stat: strength
+    value: 4
+  - type: stat
+    stat: crit_damage
+    value: 2
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 3.8
+    display: '&c[Bậc 8/10] Tăng tốc độ vung vũ khí lên &e3.8'
+  20:
+  - type: stat
+    stat: strength
+    value: 5
+  - type: stat
+    stat: crit_damage
+    value: 2
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 4.1
+    display: '&c[Bậc 9/10] Tăng tốc độ vung vũ khí lên &e4.1'
+  25:
+  - type: stat
+    stat: strength
+    value: 6
+  - type: stat
+    stat: crit_damage
+    value: 3
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:attack_speed base set 4.4
+    display: '&c[Bậc 10/10] Tăng tốc độ vung vũ khí lên &e4.4'

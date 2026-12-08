@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 123.31.207.92
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796653240155
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796691930186
+  login: 1796690620698
+money: '0'
+last-account-name: .Kunn149
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -3461.7063
+  y: 68.0
+  z: 1287.873
+  yaw: 76.3870849609375
+  pitch: 15.746810913085938
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: -16.437395
+  y: 78.0
+  z: -31.065577
+  yaw: -1.658966064453125
+  pitch: 19.7979736328125
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: 6784.9478
+    y: 71.0
+    z: -5840.0894
+    yaw: 99.78155517578125
+    pitch: 39.943145751953125

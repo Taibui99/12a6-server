@@ -1,0 +1,75 @@
+# Stencil - schematic holograms for vanilla clients.
+# Every value is read again with /stencil reload.
+
+preview:
+  # How far around each player ghost blocks are drawn (blocks). Players can lower it with /stencil radius.
+  radius: 32
+  max-radius: 96
+  # The most ghost entities one player can have at once. Nearest blocks win; use layer mode for big builds.
+  max-ghosts: 2000
+  # New ghosts sent per refresh; the rest follow on the next refreshes so nothing spikes.
+  spawn-per-refresh: 500
+  # Ticks between refresh checks. A refresh only does work when the player moved, a block changed, or the
+  # idle timer ran out.
+  refresh-ticks: 5
+  idle-refresh-ticks: 40
+  # Ghost size inside its block (1.0 = a solid full block). Block displays cannot be translucent, so a smaller
+  # cube with an outline is what reads as a hologram; 0.6 leaves most of the block see-through.
+  ghost-size: 0.6
+  # Draw a glowing outline around every ghost (also visible through walls). Verify mode uses its own colours.
+  outline: true
+  outline-color: "#7DF9FF"
+  # Draw ghosts at full brightness so they show in caves and at night.
+  lit: true
+  # Render distance multiplier for ghost entities (1.0 = the client's default of about 64 blocks).
+  view-range: 1.5
+
+verify:
+  # Glow colours used when verify mode is on.
+  glow-missing: "#4FC3F7"
+  glow-wrong: "#FF5252"
+  glow-extra: "#E040FB"
+  # After a block changes inside a placement, wait this many quiet seconds before re-scanning.
+  rescan-seconds: 3
+  # Cap on "extra" block positions remembered per placement.
+  max-extra-tracked: 200000
+
+easy-place:
+  # Whether easy place starts on for a freshly loaded placement.
+  enabled-by-default: false
+  # Refuse blocks that would pop off (torches on air) and update neighbours after placing.
+  physics: true
+  # Fire a normal BlockPlaceEvent so protection plugins can cancel the placement.
+  fire-place-event: true
+  # Pull the block from anywhere in the inventory, not only the main hand.
+  take-from-inventory: true
+
+paste:
+  # Time budget per tick shared by all running pastes and saves (milliseconds), plus a hard block cap.
+  millis-per-tick: 20
+  blocks-per-tick: 20000
+  # Restore chest contents, sign text and other block-entity data when pasting.
+  block-entities: true
+
+limits:
+  # Largest schematic that may be loaded (enclosing volume in blocks).
+  max-volume: 8000000
+  max-download-bytes: 33554432
+  download-timeout-seconds: 20
+  # Loaded schematics kept in memory, shared between players.
+  cache-size: 16
+  cache-megabytes: 256
+  # Let players load http(s) URLs with /stencil load <url>.
+  allow-urls: true
+  # Let players use sub-folders of plugins/Stencil/schematics.
+  allow-subfolders: true
+
+# Shortcuts: "/stencil load bp:abc123" expands to the base URL followed by the id.
+sources:
+  # bp: "https://blockprint.example/api/download/"
+
+# Worlds where placements are allowed; empty means every world.
+allowed-worlds: []
+
+# Show easy-place hints and paste progress on the action bar instead of in chat.
+action-bar: true

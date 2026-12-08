@@ -1,0 +1,246 @@
+backup_version: 2
+users:
+    00000000-0000-0000-0009-01f1593696e3:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 0, xp: 88.0}
+            auraskills/excavation: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 0, xp: 4.199999999999999}
+            auraskills/mining: {level: 0, xp: 0.0}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 0, xp: 50.0}
+            auraskills/farming: {level: 0, xp: 0.0}
+            auraskills/defense: {level: 0, xp: 26.799999713897705}
+        mana: 20.0
+    75375d37-dda0-3f76-8205-a825adb82118:
+        skills:
+            auraskills/archery: {level: 0, xp: 7.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 2, xp: 249.0400000000003}
+            auraskills/excavation: {level: 1, xp: 26.10000000000021}
+            auraskills/agility: {level: 3, xp: 765.48974}
+            auraskills/mining: {level: 1, xp: 94.90000000000154}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 0, xp: 40.0}
+            auraskills/farming: {level: 1, xp: 131.0}
+            auraskills/defense: {level: 2, xp: 10.772346341609957}
+        mana: 20.8
+    00000000-0000-0000-0009-01f84c1e03aa:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 6, xp: 3452.7700800000002}
+            auraskills/foraging: {level: 4, xp: 1661.8000000000036}
+            auraskills/excavation: {level: 2, xp: 464.71999999999395}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 2, xp: 402.3800000000143}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 1, xp: 130.0}
+            auraskills/farming: {level: 2, xp: 22.7}
+            auraskills/defense: {level: 2, xp: 56.827082157135}
+        mana: 21.2
+    00000000-0000-0000-0009-01f9fe344261:
+        skills:
+            auraskills/enchanting: {level: 4, xp: 961.2000000000002}
+            auraskills/archery: {level: 1, xp: 55.0}
+            auraskills/foraging: {level: 7, xp: 4917.92000000009}
+            auraskills/agility: {level: 6, xp: 803.7545999999992}
+            auraskills/excavation: {level: 4, xp: 674.9400000000019}
+            auraskills/alchemy: {level: 1, xp: 180.0}
+            auraskills/mining: {level: 12, xp: 3573.280000000655}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 4, xp: 1572.8000000000009}
+            auraskills/defense: {level: 3, xp: 737.9403662651769}
+            auraskills/farming: {level: 4, xp: 585.2999999999944}
+        mana: 24.0
+        stat_modifiers:
+        - {name: AbilityModifier-EnchantedStrength, stat: auraskills/strength, operation: ADD,
+            value: 1.0}
+        - {name: foraging-valor, stat: auraskills/strength, operation: ADD, value: 1.0}
+    41885cca-8f0c-366e-807a-cf37b0c095d0:
+        skills:
+            auraskills/enchanting: {level: 1, xp: 80.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 6, xp: 962.600000000003}
+            auraskills/agility: {level: 6, xp: 85.39201999999474}
+            auraskills/excavation: {level: 2, xp: 374.4099999999979}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 4, xp: 144.5500000000088}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 1, xp: 102.0}
+            auraskills/defense: {level: 3, xp: 255.75165634155368}
+            auraskills/farming: {level: 2, xp: 342.10000000000065}
+        mana: 21.6
+    00000000-0000-0000-0009-01f29bdd5a13:
+        skills:
+            auraskills/archery: {level: 0, xp: 57.0}
+            auraskills/enchanting: {level: 0, xp: 30.0}
+            auraskills/excavation: {level: 3, xp: 530.7399999999888}
+            auraskills/foraging: {level: 9, xp: 2920.4800000002792}
+            auraskills/agility: {level: 7, xp: 2703.3660799999975}
+            auraskills/alchemy: {level: 2, xp: 0.0}
+            auraskills/mining: {level: 6, xp: 1111.3200000000709}
+            auraskills/fishing: {level: 6, xp: 2028.5}
+            auraskills/fighting: {level: 4, xp: 391.9000000000023}
+            auraskills/farming: {level: 5, xp: 7.599999999979765}
+            auraskills/defense: {level: 3, xp: 894.7911951184267}
+        mana: 24.0
+    411b8274-44de-3d1c-95dc-8b0caff26a26:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 0, xp: 0.0}
+            auraskills/excavation: {level: 0, xp: 14.300000000000002}
+            auraskills/agility: {level: 0, xp: 45.1028}
+            auraskills/mining: {level: 0, xp: 0.0}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 0.0}
+            auraskills/defense: {level: 0, xp: 11.600000083446503}
+        mana: 20.0
+    900a54ba-350f-3dda-a810-b9658537f453:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 0, xp: 0.0}
+            auraskills/excavation: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 0, xp: 0.0}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 0.0}
+            auraskills/defense: {level: 0, xp: 21.600000858306885}
+        mana: 20.0
+    00000000-0000-0000-0009-01fc2d0830e0:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/excavation: {level: 0, xp: 1.0}
+            auraskills/foraging: {level: 4, xp: 277.11999999999694}
+            auraskills/agility: {level: 4, xp: 1233.0428}
+            auraskills/alchemy: {level: 0, xp: 30.0}
+            auraskills/mining: {level: 4, xp: 1257.2900000000002}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 3, xp: 660.5000000000001}
+            auraskills/farming: {level: 0, xp: 6.0}
+            auraskills/defense: {level: 3, xp: 424.05791425108873}
+        mana: 20.8
+    da028ad1-4901-3f10-be32-b7160ef93238:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 7, xp: 2477.1999999999985}
+            auraskills/foraging: {level: 10, xp: 5965.840000000279}
+            auraskills/agility: {level: 6, xp: 2968.6109399999955}
+            auraskills/excavation: {level: 1, xp: 80.40000000000013}
+            auraskills/mining: {level: 11, xp: 9439.220000000423}
+            auraskills/alchemy: {level: 4, xp: 1327.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 5, xp: 190.70000000000346}
+            auraskills/farming: {level: 6, xp: 105.89000000001619}
+            auraskills/defense: {level: 4, xp: 1123.874601933369}
+        mana: 28.0
+    00000000-0000-0000-0009-01f6f973309b:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 90.0}
+            auraskills/archery: {level: 0, xp: 50.0}
+            auraskills/foraging: {level: 5, xp: 702.2399999999931}
+            auraskills/agility: {level: 7, xp: 1629.4727399999952}
+            auraskills/excavation: {level: 3, xp: 415.9599999999929}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 3, xp: 312.21000000000095}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 3, xp: 690.2000000000006}
+            auraskills/defense: {level: 4, xp: 1284.4559123337237}
+            auraskills/farming: {level: 6, xp: 2851.1700000000064}
+        mana: 21.6
+    00000000-0000-0000-0009-01f442192ad8:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 3, xp: 104.47910000000016}
+            auraskills/foraging: {level: 2, xp: 200.16000000000008}
+            auraskills/excavation: {level: 0, xp: 10.999999999999996}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 0, xp: 32.599999999999994}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 1, xp: 69.0}
+            auraskills/farming: {level: 0, xp: 15.0}
+            auraskills/defense: {level: 1, xp: 106.50000235438347}
+        mana: 20.8
+    00000000-0000-0000-0009-01fb10c11b6a:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 5, xp: 873.1999999999974}
+            auraskills/agility: {level: 5, xp: 297.3142999999992}
+            auraskills/excavation: {level: 1, xp: 21.10000000000028}
+            auraskills/alchemy: {level: 0, xp: 30.0}
+            auraskills/mining: {level: 3, xp: 609.3300000000027}
+            auraskills/fishing: {level: 7, xp: 2900.5}
+            auraskills/fighting: {level: 2, xp: 66.9}
+            auraskills/defense: {level: 3, xp: 446.54164764583}
+            auraskills/farming: {level: 1, xp: 29.5}
+        mana: 22.4
+    c907891c-32e9-3edc-9459-be2a8d4f4b88:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 0, xp: 0.0}
+            auraskills/excavation: {level: 0, xp: 0.0}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 0, xp: 0.0}
+            auraskills/defense: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 0.0}
+        mana: 20.0
+    e162a0dd-b2f3-381b-b2a8-07f86e26b747:
+        skills:
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 0, xp: 0.0}
+            auraskills/agility: {level: 0, xp: 73.9454}
+            auraskills/excavation: {level: 0, xp: 2.9000000000000004}
+            auraskills/mining: {level: 0, xp: 0.4}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 0, xp: 0.0}
+            auraskills/farming: {level: 0, xp: 0.0}
+            auraskills/defense: {level: 0, xp: 36.71999955177307}
+        mana: 20.0
+    00000000-0000-0000-0009-01f25220f2a8:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 2, xp: 181.2800000000001}
+            auraskills/agility: {level: 3, xp: 513.7887800000001}
+            auraskills/excavation: {level: 0, xp: 19.00000000000001}
+            auraskills/alchemy: {level: 0, xp: 30.0}
+            auraskills/mining: {level: 5, xp: 1539.950000000014}
+            auraskills/fishing: {level: 0, xp: 0.0}
+            auraskills/fighting: {level: 3, xp: 720.1000000000003}
+            auraskills/defense: {level: 4, xp: 1628.138529181479}
+            auraskills/farming: {level: 1, xp: 92.0}
+        mana: 20.8
+        stat_modifiers:
+        - {name: mining-stamina, stat: auraskills/toughness, operation: ADD, value: 1.0}
+    aff5a280-35bf-3584-8d37-55ab002c1de6:
+        skills:
+            auraskills/enchanting: {level: 0, xp: 0.0}
+            auraskills/archery: {level: 0, xp: 0.0}
+            auraskills/foraging: {level: 3, xp: 590.8000000000005}
+            auraskills/agility: {level: 5, xp: 1845.5640799999996}
+            auraskills/excavation: {level: 0, xp: 96.30000000000024}
+            auraskills/alchemy: {level: 0, xp: 0.0}
+            auraskills/mining: {level: 0, xp: 46.60000000000003}
+            auraskills/fishing: {level: 4, xp: 687.5}
+            auraskills/fighting: {level: 2, xp: 55.00000000000001}
+            auraskills/defense: {level: 1, xp: 96.34212663769722}
+            auraskills/farming: {level: 0, xp: 10.0}
+        mana: 22.0

@@ -1,0 +1,95 @@
+menu_title: '&b&l✦ CHÀO MỪNG ĐẾN 12a6 Sever ✦'
+open_command:
+  - welcome
+  - chaomung
+size: 27
+register_command: true
+items:
+  'border':
+    material: LIGHT_BLUE_STAINED_GLASS_PANE
+    slots:
+      - 0-9
+      - 17-21
+      - 23-26
+    display_name: ' '
+
+  'info':
+    material: NETHER_STAR
+    slot: 10
+    display_name: '&b&lChào Mừng %player_name%!'
+    lore:
+      - '&7Chào mừng bạn đến với server'
+      - '&f&l12a6 Sever &7(Java & Bedrock)'
+      - ''
+      - '&a• Chơi sinh tồn cùng các bạn trong lớp'
+      - '&a• Hỗ trợ cả PC và điện thoại'
+      - '&e• Nhớ nhận Quà Tân Thủ ở ô bên cạnh!'
+
+  'starter_kit':
+    material: CHEST
+    slot: 12
+    display_name: '&6&lNhận Quà Tân Thủ'
+    lore:
+      - '&7Nhận bộ dụng cụ khởi đầu miễn phí:'
+      - '&f• 1x Kiếm Đá, 1x Cúp Đá, 1x Rìu Đá'
+      - '&f• 16x Bánh Mì, 16x Đuốc'
+      - '&7(Mỗi người nhận 1 lần)'
+      - ''
+      - '&e▸ Bấm để nhận quà ngay!'
+    left_click_commands:
+      - '[close]'
+      - '[player] kit tantu'
+    right_click_commands:
+      - '[close]'
+      - '[player] kit tantu'
+
+  'rules':
+    material: WRITABLE_BOOK
+    slot: 13
+    display_name: '&e&lNội Quy Lớp Học'
+    lore:
+      - '&f1. Không phá công trình, trộm đồ của bạn'
+      - '&f2. Không dùng hack/cheat gây mất cân bằng'
+      - '&f3. Vui vẻ, hòa đồng, giúp đỡ nhau sinh tồn'
+      - ''
+      - '&7Vi phạm sẽ bị &cCảnh Cáo / Ban &7bởi Lớp Trưởng!'
+
+  'open_main_menu':
+    material: COMPASS
+    slot: 14
+    display_name: '&a&lMở Menu Tiện Ích (/menu)'
+    lore:
+      - '&7Mở bảng điều khiển nhanh:'
+      - '&f• Về Spawn, Về Nhà (/home), Lưu Nhà'
+      - '&f• Hướng dẫn dịch chuyển tới bạn (/tpa)'
+      - ''
+      - '&e▸ Bấm để chuyển sang Menu chính'
+    left_click_commands:
+      - '[openguimenu] main_menu'
+    right_click_commands:
+      - '[openguimenu] main_menu'
+
+  'start_playing':
+    material: EMERALD_BLOCK
+    slot: 16
+    display_name: '&a&lBắt Đầu Chơi!'
+    lore:
+      - '&7Đóng bảng chào mừng này và bắt đầu'
+      - '&7khám phá thế giới cùng cả lớp!'
+      - ''
+      - '&e▸ Bấm để đóng'
+    left_click_commands:
+      - '[close]'
+      - '[message] &b[12a6 Sever] &fChúc bạn chơi game vui vẻ! Cần gì hãy gõ &e/menu &fnhé.'
+    right_click_commands:
+      - '[close]'
+      - '[message] &b[12a6 Sever] &fChúc bạn chơi game vui vẻ! Cần gì hãy gõ &e/menu &fnhé.'
+
+  'close':
+    material: BARRIER
+    slot: 22
+    display_name: '&c&lĐóng'
+    left_click_commands:
+      - '[close]'
+    right_click_commands:
+      - '[close]'

@@ -1,0 +1,111 @@
+patterns:
+- type: stat
+  stat: regeneration
+  value: 1
+  pattern:
+    interval: 1
+- type: stat
+  stat: wisdom
+  value: 1
+  pattern:
+    interval: 2
+levels:
+  2:
+  - type: stat
+    stat: speed
+    value: 1
+  - type: stat
+    stat: regeneration
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.40
+    display: '&b[Bậc 2/10] Tăng lực nhảy cơ bản lên &e0.40'
+  4:
+  - type: stat
+    stat: speed
+    value: 1
+  - type: stat
+    stat: regeneration
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.41
+    display: '&b[Bậc 3/10] Tăng lực nhảy cơ bản lên &e0.41'
+  6:
+  - type: stat
+    stat: speed
+    value: 2
+  - type: stat
+    stat: regeneration
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.39
+    display: '&b[Bậc 4/10] Tăng lực nhảy cơ bản lên &e0.39'
+  8:
+  - type: stat
+    stat: speed
+    value: 2
+  - type: stat
+    stat: regeneration
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.42
+    display: '&b[Bậc 5/10] Tăng lực nhảy cơ bản lên &e0.42'
+  10:
+  - type: stat
+    stat: speed
+    value: 3
+  - type: stat
+    stat: regeneration
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.43
+    display: '&b[Bậc 6/10] Tăng lực nhảy cơ bản lên &e0.43'
+  13:
+  - type: stat
+    stat: speed
+    value: 3
+  - type: stat
+    stat: regeneration
+    value: 1
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.45
+    display: '&b[Bậc 7/10] Tăng lực nhảy cơ bản lên &e0.45'
+  16:
+  - type: stat
+    stat: speed
+    value: 4
+  - type: stat
+    stat: regeneration
+    value: 2
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.47
+    display: '&b[Bậc 8/10] Tăng lực nhảy cơ bản lên &e0.47'
+  20:
+  - type: stat
+    stat: speed
+    value: 5
+  - type: stat
+    stat: regeneration
+    value: 2
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.49
+    display: '&b[Bậc 9/10] Tăng lực nhảy cơ bản lên &e0.49'
+  25:
+  - type: stat
+    stat: speed
+    value: 6
+  - type: stat
+    stat: regeneration
+    value: 3
+  - type: command
+    executor: console
+    command: minecraft:attribute {player} minecraft:jump_strength base set 0.52
+    display: '&b[Bậc 10/10] Tăng lực nhảy cơ bản lên &e0.52'

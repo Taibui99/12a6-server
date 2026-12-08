@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 116.110.41.12
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796691779539
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796691937231
+  login: 1796708788440
+money: '0'
+last-account-name: .Karimewo
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 115.930115
+  y: 77.0
+  z: -79.67577
+  yaw: 95.18194580078125
+  pitch: 32.63372802734375
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 87.98523
+  y: 63.0
+  z: -125.54004
+  yaw: -98.010009765625
+  pitch: 32.44087219238281
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: 108.909355
+    y: 80.0
+    z: -66.7659
+    yaw: 107.60137939453125
+    pitch: 5.569671630859375

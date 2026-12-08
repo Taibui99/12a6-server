@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 116.110.41.174
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796565019438
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796650579288
+  login: 1796650493971
+money: '0'
+last-account-name: bobuongbinhhihi
+logoutlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 20.864663377686238
+  y: 71.9375
+  z: -80.39105262392609
+  yaw: 16.345428466796875
+  pitch: 4.349978923797607
+homes:
+  home:
+    world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+    world-name: world
+    x: -860.6999999880791
+    y: 66.0
+    z: -1355.6060064910325
+    yaw: -105.14996337890625
+    pitch: 23.54998016357422
+lastlocation:
+  world: 02b5b999-c259-4d9c-ae29-c08a156fca28
+  world-name: world
+  x: 14.325900584117981
+  y: 72.0
+  z: -49.945900701657834
+  yaw: -96.15570068359375
+  pitch: 13.349750518798828
