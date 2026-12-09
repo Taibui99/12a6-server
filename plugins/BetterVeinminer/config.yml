@@ -46,22 +46,104 @@ per-ore-cooldowns:
 permission-levels:
   bvm.lv2:
     max-blocks: 2
-  bvm.lv3:
-    max-blocks: 3
   bvm.lv4:
-    max-blocks: 5
-  bvm.lv5:
-    max-blocks: 8
+    max-blocks: 3
   bvm.lv6:
-    max-blocks: 12
-  bvm.lv7:
-    max-blocks: 18
+    max-blocks: 4
   bvm.lv8:
-    max-blocks: 26
-  bvm.lv9:
-    max-blocks: 40
+    max-blocks: 5
   bvm.lv10:
-    max-blocks: 64
+    max-blocks: 6
+  bvm.lv12:
+    max-blocks: 7
+  bvm.lv14:
+    max-blocks: 8
+  bvm.lv16:
+    max-blocks: 9
+  bvm.lv18:
+    max-blocks: 10
+  bvm.lv20:
+    max-blocks: 11
+  bvm.lv22:
+    max-blocks: 12
+  bvm.lv24:
+    max-blocks: 13
+  bvm.lv26:
+    max-blocks: 14
+  bvm.lv28:
+    max-blocks: 15
+  bvm.lv30:
+    max-blocks: 16
+  bvm.lv32:
+    max-blocks: 17
+  bvm.lv34:
+    max-blocks: 18
+  bvm.lv36:
+    max-blocks: 19
+  bvm.lv38:
+    max-blocks: 20
+  bvm.lv40:
+    max-blocks: 21
+  bvm.lv42:
+    max-blocks: 22
+  bvm.lv44:
+    max-blocks: 23
+  bvm.lv46:
+    max-blocks: 24
+  bvm.lv48:
+    max-blocks: 25
+  bvm.lv50:
+    max-blocks: 26
+  bvm.lv52:
+    max-blocks: 27
+  bvm.lv54:
+    max-blocks: 28
+  bvm.lv56:
+    max-blocks: 29
+  bvm.lv58:
+    max-blocks: 30
+  bvm.lv60:
+    max-blocks: 31
+  bvm.lv62:
+    max-blocks: 32
+  bvm.lv64:
+    max-blocks: 33
+  bvm.lv66:
+    max-blocks: 34
+  bvm.lv68:
+    max-blocks: 35
+  bvm.lv70:
+    max-blocks: 36
+  bvm.lv72:
+    max-blocks: 37
+  bvm.lv74:
+    max-blocks: 38
+  bvm.lv76:
+    max-blocks: 39
+  bvm.lv78:
+    max-blocks: 40
+  bvm.lv80:
+    max-blocks: 41
+  bvm.lv82:
+    max-blocks: 42
+  bvm.lv84:
+    max-blocks: 43
+  bvm.lv86:
+    max-blocks: 44
+  bvm.lv88:
+    max-blocks: 45
+  bvm.lv90:
+    max-blocks: 46
+  bvm.lv92:
+    max-blocks: 47
+  bvm.lv94:
+    max-blocks: 48
+  bvm.lv96:
+    max-blocks: 49
+  bvm.lv98:
+    max-blocks: 50
+  bvm.lv100:
+    max-blocks: 51
 daily-limits:
   enabled: false
   limit-per-day: 10
